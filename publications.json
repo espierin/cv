@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0001-9441-1019",
-  "generatedAt": "2026-11-27T14:12:21.217Z",
+  "generatedAt": "2026-12-01T22:55:06.282Z",
   "source": "ORCID scholarly publications with verified Eric Spierings authorship; conference abstracts classified separately; enriched with Crossref, Europe PMC and OpenAlex metadata; curated conference abstracts verified against publisher, congress and institutional sources",
   "includedWorkTypes": [
     "book",
@@ -294,8 +294,8 @@
           ]
         },
         {
-          "name": "Matthew Cusick",
-          "orcid": "",
+          "name": "Matthew F. Cusick",
+          "orcid": "https://orcid.org/0000-0002-0383-9747",
           "position": "last",
           "corresponding": false,
           "institutions": [
@@ -7171,7 +7171,7 @@
           "score": 0.0005000000237487257
         }
       ],
-      "citedByCount": 65,
+      "citedByCount": 66,
       "countsByYear": [
         {
           "year": 2026,
@@ -7183,7 +7183,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 14
+          "cited_by_count": 15
         },
         {
           "year": 2023,
@@ -7491,11 +7491,11 @@
           "score": 0.05460000038146973
         }
       ],
-      "citedByCount": 62,
+      "citedByCount": 63,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2025,
@@ -8704,8 +8704,13 @@
         "HLA-F",
         "natural killer cells",
         "human adenovirus",
-        "immunotherapy",
-        "antiviral immunity"
+        "adenovirus type 5",
+        "HLA-Bw4",
+        "allogeneic hematopoietic stem cell transplantation",
+        "intestinal organoids",
+        "viral immune evasion",
+        "viremia clearance",
+        "immunocompromised children"
       ],
       "openAlexTopics": [
         {
@@ -17091,7 +17096,7 @@
           "score": 0.00019999999494757503
         }
       ],
-      "citedByCount": 46,
+      "citedByCount": 47,
       "countsByYear": [
         {
           "year": 2026,
@@ -17123,7 +17128,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 3
+          "cited_by_count": 4
         }
       ],
       "isOpenAccess": true,
@@ -19211,7 +19216,8 @@
       "volumeIssuePages": "vol. 9, pp. 321",
       "categories": [
         "matching",
-        "outcome"
+        "outcome",
+        "diagnostics"
       ],
       "primaryCategoryLabel": "Epitope matching",
       "key": true,
@@ -19244,10 +19250,9 @@
         "graft failure",
         "HLA mismatch",
         "HLA class II epitopes",
+        "donor-specific HLA antibodies",
         "graft survival",
-        "donor selection",
-        "de novo DSA",
-        "HLA matching"
+        "donor selection"
       ],
       "openAlexTopics": [
         {
@@ -19340,7 +19345,7 @@
       "openAlexType": "letter",
       "crossrefType": "journal-article",
       "openAlexUrl": "https://openalex.org/W2761181768",
-      "abstract": "To the Editor: We thank Guidicelli et al. for sharing their valuable thoughts on our recent publication1Lachmann N, Niemann M, Reinke P, et al. Donor recipient matching based on predicted indirectly recognizable HLA epitopes independently predicts the incidence of de novo donor-specific HLA antibodies following renal transplantation [published online ahead of print 2017]. Am J Transplant. https://doi.org/10.1111/ajt.14393Google Scholar and appreciate the suggestions and ideas for further improvements of PIRCHE-matching.2Guidicelli G, Taupin JL, Visentin J. Predicted indirectly recognizable HLA epitopes (PIRCHE): only the tip of the iceberg? [published online ahead of print 2017]. Am J Transplant. https://doi.org/10.1111/ajt.14474Google Scholar Missing consideration of some allopeptides is a limitation of the version of PIRCHE used in this study. The latest version takes into account additional HLA allopeptide sources (eg, DQA1, DPA1, and more), which hopefully increases the predictive power of the algorithm. However, this feature could not be applied to our retrospective study, as the present data set is incomplete for DQA and DP typings. We acknowledge that the current lack of high-resolution typing is a limitation, and we hope that in the future, technically improved HLA typing methodologies will allow us to consider more precise data, avoiding imputation of genotypes. Including DQA/DQB and DPA/DPB, as allopeptide presenters may further contribute to the predictive power of PIRCHE. Considering alternatively spliced antigenic peptides may be promising as it might have a significant influence on the set of self- but also allopeptides. However, the incidence and significance of splice variants of HLA are currently unknown. Once limitations of in silico prediction of spliced peptides and binding affinity are overcome, this may explain some current outliers in prediction. PIRCHE derived from allo minor histocompatibility antigens (MHA) are currently under investigation in the context of stem cell transplantation. Whether there is an influence of MHA mismatches on the HLA dnDSA development after kidney transplantation has to be determined. The idea of increasing specificity by neglecting peptides that will not occur in vivo based on predicted cleavage sites of lysosomal proteases might be a promising strategy. In the context of stem cell transplantation, PIRCHE already considers the characteristic cleavage of the proteasome within CD8+ T cells.3Thus KA Ruizendaal MT de Hoop TA et al.Refinement of the definition of permissible HLA-DPB1 mismatches with predicted indirectly recognizable HLA-DPB1 epitopes.Biol Blood Marrow Transplant. 2014; 20: 1705-1710Abstract Full Text Full Text PDF PubMed Scopus (26) Google Scholar For applying PIRCHE in kidney transplantation, corresponding prediction tools are currently under evaluation. It is tempting to consider the human proteome as peptide background to further refine the model of thymic negative selection. However, comparison of HLA-derived peptides with the human proteome (15-mers from IMGT- versus NextProt-database; own analysis) revealed that the set of HLA-derived peptides is very different from the set of peptides derived from other human proteins. There is no overlap between both sets. Thus, there is practically no impact on the calculation of PIRCHE to be expected. Whether this still holds true for alternatively spliced peptides has to be analyzed in the future. A different strategy may be the combination of HLAMatchmaker and PIRCHE, considering only eplet-mismatched HLA as allopeptide source. Preliminary data on this linked recognition approach suggest that it might have both a better discriminative ability and calibration in the prediction of dnDSA than each individual approach.4Lachmann N Staeck O Niemann M et al.Predicted indirectly recognizable HLA epitopes from eplet mismatches correlate with de novo donor-specific HLA antibodies after kidney transplantation [abstract].HLA. 2017; 89: 346-347Google Scholar In conclusion, we agree with the team from Bordeaux that epitope matching may represent the future pathway of alloimmune evaluation, and considering PIRCHE may change how epitope compatibility is being assessed. Even though it certainly involves further improvements, PIRCHE is already a powerful tool for predicting indirect allorecognition. The authors of this manuscript have conflicts of interest to disclose as described by the American Journal of Transplantation. MN is employee of PIRCHE AG that runs the PIRCHE web-portal. Eric Spierings: The UMC Utrecht has filed a patent application on the prediction of an alloimmune response against mismatched HLA. Eric Spierings is listed as inventor on this patent. The other authors have no conflicts of interest to disclose.",
+      "abstract": "To the Editor: We thank Guidicelli et al. for sharing their valuable thoughts on our recent publication1Lachmann N, Niemann M, Reinke P, et al. Donor recipient matching based on predicted indirectly recognizable HLA epitopes independently predicts the incidence of de novo donor-specific HLA antibodies following renal transplantation [published online ahead of print 2017]. Am J Transplant. https://doi.org/10.1111/ajt.14393Google Scholar and appreciate the suggestions and ideas for further improvements of PIRCHE-matching.2Guidicelli G, Taupin JL, Visentin J. Predicted indirectly recognizable HLA epitopes (PIRCHE): only the tip of the iceberg? [published online ahead of print 2017]. Am J Transplant. https://doi.org/10.1111/ajt.14474Google Scholar Missing consideration of some allopeptides is a limitation of the version of PIRCHE used in this study. The latest version takes into account additional HLA allopeptide sources (eg, DQA1, DPA1, and more), which hopefully increases the predictive power of the algorithm. However, this feature could not be applied to our retrospective study, as the present data set is incomplete for DQA and DP typings. We acknowledge that the current lack of high-resolution typing is a limitation, and we hope that in the future, technically improved HLA typing methodologies will allow us to consider more precise data, avoiding imputation of genotypes. Including DQA/DQB and DPA/DPB, as allopeptide presenters may further contribute to the predictive power of PIRCHE. Considering alternatively spliced antigenic peptides may be promising as it might have a significant influence on the set of self- but also allopeptides. However, the incidence and significance of splice variants of HLA are currently unknown. Once limitations of in silico prediction of spliced peptides and binding affinity are overcome, this may explain some current outliers in prediction. PIRCHE derived from allo minor histocompatibility antigens (MHA) are currently under investigation in the context of stem cell transplantation. Whether there is an influence of MHA mismatches on the HLA dnDSA development after kidney transplantation has to be determined. The idea of increasing specificity by neglecting peptides that will not occur in vivo based on predicted cleavage sites of lysosomal proteases might be a promising strategy. In the context of stem cell transplantation, PIRCHE already considers the characteristic cleavage of the proteasome within CD8+ T cells.3Thus KA Ruizendaal MT de Hoop TA et al. Refinement of the definition of permissible HLA-DPB1 mismatches with predicted indirectly recognizable HLA-DPB1 epitopes. Biol Blood Marrow Transplant. 2014; 20: 1705-1710Abstract Full Text Full Text PDF PubMed Scopus (26) Google Scholar For applying PIRCHE in kidney transplantation, corresponding prediction tools are currently under evaluation. It is tempting to consider the human proteome as peptide background to further refine the model of thymic negative selection. However, comparison of HLA-derived peptides with the human proteome (15-mers from IMGT- versus NextProt-database; own analysis) revealed that the set of HLA-derived peptides is very different from the set of peptides derived from other human proteins. There is no overlap between both sets. Thus, there is practically no impact on the calculation of PIRCHE to be expected. Whether this still holds true for alternatively spliced peptides has to be analyzed in the future. A different strategy may be the combination of HLAMatchmaker and PIRCHE, considering only eplet-mismatched HLA as allopeptide source. Preliminary data on this linked recognition approach suggest that it might have both a better discriminative ability and calibration in the prediction of dnDSA than each individual approach.4Lachmann N Staeck O Niemann M et al. Predicted indirectly recognizable HLA epitopes from eplet mismatches correlate with de novo donor-specific HLA antibodies after kidney transplantation [abstract].HLA. 2017; 89: 346-347Google Scholar In conclusion, we agree with the team from Bordeaux that epitope matching may represent the future pathway of alloimmune evaluation, and considering PIRCHE may change how epitope compatibility is being assessed. Even though it certainly involves further improvements, PIRCHE is already a powerful tool for predicting indirect allorecognition. The authors of this manuscript have conflicts of interest to disclose as described by the American Journal of Transplantation. MN is employee of PIRCHE AG that runs the PIRCHE web-portal. Eric Spierings: The UMC Utrecht has filed a patent application on the prediction of an alloimmune response against mismatched HLA. Eric Spierings is listed as inventor on this patent. The other authors have no conflicts of interest to disclose.",
       "authors": [
         {
           "name": "Nils Lachmann",
@@ -20693,7 +20698,7 @@
           "score": 0.0868000015616417
         }
       ],
-      "citedByCount": 29,
+      "citedByCount": 30,
       "countsByYear": [
         {
           "year": 2025,
@@ -20717,7 +20722,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 5
+          "cited_by_count": 6
         },
         {
           "year": 2019,
@@ -21719,7 +21724,7 @@
           "score": 0.08730000257492065
         }
       ],
-      "citedByCount": 53,
+      "citedByCount": 54,
       "countsByYear": [
         {
           "year": 2026,
@@ -21751,7 +21756,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 5
+          "cited_by_count": 6
         },
         {
           "year": 2018,
@@ -22430,7 +22435,7 @@
           "score": 0.002099999925121665
         }
       ],
-      "citedByCount": 93,
+      "citedByCount": 94,
       "countsByYear": [
         {
           "year": 2026,
@@ -22470,7 +22475,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 13
+          "cited_by_count": 14
         },
         {
           "year": 2016,
@@ -25816,7 +25821,7 @@
           "score": 0.006599999964237213
         }
       ],
-      "citedByCount": 134,
+      "citedByCount": 135,
       "countsByYear": [
         {
           "year": 2026,
@@ -25856,7 +25861,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 15
+          "cited_by_count": 16
         },
         {
           "year": 2016,
@@ -26151,7 +26156,7 @@
           "score": 0.03020000085234642
         }
       ],
-      "citedByCount": 106,
+      "citedByCount": 107,
       "countsByYear": [
         {
           "year": 2026,
@@ -26171,7 +26176,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 5
+          "cited_by_count": 6
         },
         {
           "year": 2021,
@@ -26438,8 +26443,8 @@
           ]
         },
         {
-          "name": "E. Campos",
-          "orcid": "",
+          "name": "Érika F. Campos",
+          "orcid": "https://orcid.org/0000-0002-7180-2364",
           "position": "middle",
           "corresponding": false,
           "institutions": [
@@ -27064,7 +27069,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 109,
+      "citedByCount": 111,
       "countsByYear": [
         {
           "year": 2026,
@@ -27100,7 +27105,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2017,
@@ -27108,7 +27113,7 @@
         },
         {
           "year": 2016,
-          "cited_by_count": 5
+          "cited_by_count": 6
         },
         {
           "year": 2015,
@@ -28339,9 +28344,9 @@
       "typeLabel": "Journal-Article",
       "doi": "10.1111/iji.12022",
       "pmid": "23279968",
-      "pmcid": null,
+      "pmcid": "PMC3887040",
       "url": "http://europepmc.org/abstract/med/23279968",
-      "fullTextUrl": null,
+      "fullTextUrl": "https://europepmc.org/articles/PMC3887040",
       "bestOpenAccessUrl": "https://doi.org/10.1111/iji.12022",
       "openAlexId": "https://openalex.org/W1966911627",
       "openAlexType": "article",
@@ -28526,7 +28531,14 @@
       "key": false,
       "impactFactor": null,
       "impactFactorSource": null,
-      "meshTerms": [],
+      "meshTerms": [
+        "Humans",
+        "Graft vs Host Disease",
+        "HLA Antigens",
+        "Hematopoietic Stem Cell Transplantation",
+        "Immunogenetics",
+        "Histocompatibility"
+      ],
       "keywords": [
         "histocompatibility",
         "HLA matching",
@@ -28553,7 +28565,7 @@
           "score": 0.002400000113993883
         }
       ],
-      "citedByCount": 36,
+      "citedByCount": 37,
       "countsByYear": [
         {
           "year": 2026,
@@ -28581,7 +28593,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2017,
@@ -29120,7 +29132,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 21,
+      "citedByCount": 22,
       "countsByYear": [
         {
           "year": 2023,
@@ -29137,6 +29149,10 @@
         {
           "year": 2019,
           "cited_by_count": 2
+        },
+        {
+          "year": 2018,
+          "cited_by_count": 1
         },
         {
           "year": 2017,
@@ -29924,7 +29940,7 @@
         },
         {
           "name": "Fang Wu",
-          "orcid": "https://orcid.org/0000-0002-3496-4663",
+          "orcid": "https://orcid.org/0000-0003-0975-811X",
           "position": "middle",
           "corresponding": false,
           "institutions": [
@@ -32627,7 +32643,7 @@
           "score": 0.0017999999690800905
         }
       ],
-      "citedByCount": 51,
+      "citedByCount": 50,
       "countsByYear": [
         {
           "year": 2025,
@@ -32671,7 +32687,7 @@
         },
         {
           "year": 2014,
-          "cited_by_count": 5
+          "cited_by_count": 4
         },
         {
           "year": 2013,
@@ -34243,7 +34259,7 @@
           "score": 0
         }
       ],
-      "citedByCount": 84,
+      "citedByCount": 85,
       "countsByYear": [
         {
           "year": 2025,
@@ -34283,7 +34299,7 @@
         },
         {
           "year": 2016,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2015,
@@ -34612,7 +34628,7 @@
       "openAlexType": "article",
       "crossrefType": "journal-article",
       "openAlexUrl": "https://openalex.org/W1982336560",
-      "abstract": "In the surgical repair of peripheral nerve injury, a gap between the proximal and the distal nerve stump is frequently encountered. The standard treatment involves bridging the gap with nerve autografts. These grafts, like the Wallerian degenerated distal nerve part, consist of empty tubes and Schwann cells (1). Regenerating axons are able to grow through these tubes and reconnect with their target organs. However, disadvantages of harvesting nerve autografts are donor site morbidity, limited supply, and prolonged surgical procedures (2). Therefore, research has been focused on the production of artificial nerve grafts to bridge these gaps. In optimizing these grafts, adding Schwann cells to the lumen has been proved successful in rats (2). Schwann cells secrete growth factors and produce extracellular matrix proteins, which are both stimulatory agents in nerve regeneration (3). Artificial tubes can easily be filled with in vitro cultured Schwann cells from inbred rat strains. Rejection of allografted rat Schwann cells, however, has previously been reported (4). Similarly, when artificial nerve guides filled with allogenic Schwann cells have to be implanted in humans, the problem of immunological recognition and rejection of donor material is raised. We performed a pilot experiment to test allorecognition of human Schwann cells of two different hosts using peripheral blood mononuclear cells (PBMC) of HLA-DR matched and mismatched individuals. Primary human Schwann cells were isolated and propagated as described before (5). Schwann cells were seeded into 96-well, roundbottom plates at a density of 500 cells per well. PBMC of 6 individuals were isolated using a Ficoll gradient and added at a density of 150.000 PBMC per well in triplicate. After 5 days, proliferation was measured by incorporation of 3H-Thymidine, which was added 16 hr before the assay was terminated. Significant differences were observed between proliferation of PBMC of matched and mismatched individuals (Fig. 1). Figure 1: Allorecognition of primary human Schwann cell cultures A and B by matched and mismatched PBMC. Results are depicted as mean counts/min±SEM. HLA-DR type of PBMC and Schwann cells are given in the graph. Allorecognition is equally present when PBMC are mismatched for one or two alleles and absent when matched.Allorecognition was absent in HLA-DR compatible combinations. However, when PBMC were mismatched in one or both alleles, an identical increase in response was observed. Our results strongly suggest that implanted artificial nerve guides filled with allogenic human Schwann cells are likely to be rejected. Even mismatching of one of the DR-alleles results in a huge immunological response, showing its forceful character. To avoid lifelong administration of immunosuppressive drugs, the problem of allorecognition and subsequent rejection of the graft in humans could, theoretically, be overcome in different ways. First, Schwann cells could be collected from HLA-DR typed donors (postmortem). Alternatively, a piece of a small cutaneous nerve with neglectible sensory deficit may be taken from the patient to generate an artificial graft filled with cultured autologous Schwann cells. This method, however, not only requires two surgical interventions, but also the certainty at the time of presentation of the case that immediate reconstruction is not likely to give better results. In elaborating this option, it would be interesting to analyze whether Schwann cell cultures can also be generated from the distal nerve stump, which could be tested in animal models. Eric Spierings1 Carmen L. A. M. Vleggeert-Lankamp Enrico Marani Ralph T. W. M. Thomeer Tom H. M. Ottenhoff",
+      "abstract": "In the surgical repair of peripheral nerve injury, a gap between the proximal and the distal nerve stump is frequently encountered. The standard treatment involves bridging the gap with nerve autografts. These grafts, like the Wallerian degenerated distal nerve part, consist of empty tubes and Schwann cells (1). Regenerating axons are able to grow through these tubes and reconnect with their target organs. However, disadvantages of harvesting nerve autografts are donor site morbidity, limited supply, and prolonged surgical procedures (2). Therefore, research has been focused on the production of artificial nerve grafts to bridge these gaps. In optimizing these grafts, adding Schwann cells to the lumen has been proved successful in rats (2). Schwann cells secrete growth factors and produce extracellular matrix proteins, which are both stimulatory agents in nerve regeneration (3). Artificial tubes can easily be filled with in vitro cultured Schwann cells from inbred rat strains. Rejection of allografted rat Schwann cells, however, has previously been reported (4). Similarly, when artificial nerve guides filled with allogenic Schwann cells have to be implanted in humans, the problem of immunological recognition and rejection of donor material is raised. We performed a pilot experiment to test allorecognition of human Schwann cells of two different hosts using peripheral blood mononuclear cells (PBMC) of HLA-DR matched and mismatched individuals. Primary human Schwann cells were isolated and propagated as described before (5). Schwann cells were seeded into 96-well, roundbottom plates at a density of 500 cells per well. PBMC of 6 individuals were isolated using a Ficoll gradient and added at a density of 150.000 PBMC per well in triplicate. After 5 days, proliferation was measured by incorporation of 3H-Thymidine, which was added 16 hr before the assay was terminated. Significant differences were observed between proliferation of PBMC of matched and mismatched individuals (Fig. 1). Figure 1: Allorecognition of primary human Schwann cell cultures A and B by matched and mismatched PBMC. Results are depicted as mean counts/min±SEM. HLA-DR type of PBMC and Schwann cells are given in the graph. Allorecognition is equally present when PBMC are mismatched for one or two alleles and absent when matched. Allorecognition was absent in HLA-DR compatible combinations. However, when PBMC were mismatched in one or both alleles, an identical increase in response was observed. Our results strongly suggest that implanted artificial nerve guides filled with allogenic human Schwann cells are likely to be rejected. Even mismatching of one of the DR-alleles results in a huge immunological response, showing its forceful character. To avoid lifelong administration of immunosuppressive drugs, the problem of allorecognition and subsequent rejection of the graft in humans could, theoretically, be overcome in different ways. First, Schwann cells could be collected from HLA-DR typed donors (postmortem). Alternatively, a piece of a small cutaneous nerve with neglectible sensory deficit may be taken from the patient to generate an artificial graft filled with cultured autologous Schwann cells. This method, however, not only requires two surgical interventions, but also the certainty at the time of presentation of the case that immediate reconstruction is not likely to give better results. In elaborating this option, it would be interesting to analyze whether Schwann cell cultures can also be generated from the distal nerve stump, which could be tested in animal models. Eric Spierings1 Carmen L. A. M. Vleggeert-Lankamp Enrico Marani Ralph T. W. M. Thomeer Tom H. M. Ottenhoff",
       "authors": [
         {
           "name": "Eric Spierings",
@@ -35864,7 +35880,7 @@
       "fullTextUrl": null,
       "bestOpenAccessUrl": null,
       "openAlexId": "https://openalex.org/W7165365350",
-      "openAlexType": "article",
+      "openAlexType": "conference-abstract",
       "crossrefType": "journal-article",
       "openAlexUrl": "https://openalex.org/W7165365350",
       "abstract": null,
@@ -36314,10 +36330,10 @@
       "fullTextUrl": null,
       "bestOpenAccessUrl": "https://doi.org/10.1016/j.ajt.2025.07.1257",
       "openAlexId": "https://openalex.org/W4412851589",
-      "openAlexType": "article",
+      "openAlexType": "conference-abstract",
       "crossrefType": "journal-article",
       "openAlexUrl": "https://openalex.org/W4412851589",
-      "abstract": "Purpose: In kidney transplantation, HLA molecular mismatches are associated with de novo DSA production. We have reported that the prevalence of de novo DSA production is significantly lower in patients with good matching of both T cell and B cell epitopes, and we are planning to minimize immunosuppressive therapy in these patients.The next challenge is the detection of immunogenic epitopes. While there have been scattered reports on B cell epitopes, there have been few reports on T cell epitopes due to the large number of peptides to be evaluated.",
+      "abstract": "Purpose: In kidney transplantation, HLA molecular mismatches are associated with de novo DSA production. We have reported that the prevalence of de novo DSA production is significantly lower in patients with good matching of both T cell and B cell epitopes, and we are planning to minimize immunosuppressive therapy in these patients. The next challenge is the detection of immunogenic epitopes. While there have been scattered reports on B cell epitopes, there have been few reports on T cell epitopes due to the large number of peptides to be evaluated.",
       "authors": [
         {
           "name": "T. Kobayashi"
@@ -36565,7 +36581,7 @@
       "fullTextUrl": null,
       "bestOpenAccessUrl": "https://doi.org/10.1016/j.ajt.2025.07.1252",
       "openAlexId": "https://openalex.org/W4412851562",
-      "openAlexType": "article",
+      "openAlexType": "conference-abstract",
       "crossrefType": "journal-article",
       "openAlexUrl": "https://openalex.org/W4412851562",
       "abstract": "Purpose: Broad HLA sensitization induced by a first transplantation may limit the donor pool for a subsequent transplantation significantly. Identification of patients at a high risk of sensitization offers the opportunity to tailor immunosuppression strategies after loss of graft function to reduce this risk, with resultant increased chances of re-transplantation.",
@@ -40561,7 +40577,7 @@
       "fullTextUrl": null,
       "bestOpenAccessUrl": "https://doi.org/10.1016/j.bbmt.2016.12.341",
       "openAlexId": "https://openalex.org/W2590743714",
-      "openAlexType": "article",
+      "openAlexType": "conference-abstract",
       "crossrefType": "journal-article",
       "openAlexUrl": "https://openalex.org/W2590743714",
       "abstract": "Background: The PIRCHE (predicted indirectly recognizable HLA epitopes) algorithm defines potential epitopes that can be presented by the shared patient HLA and subsequently lead to indirect recognition of mismatched HLA by the donor T cells. Previous European studies (Hovon, The Netherlands and UKE Hamburg, Germany) showed that indirect recognition of HLA disparities may be important for the occurrence of alloreactivity after HLA 9/10 matched unrelated donor HCT. In these studies, the number of PIRCHE correlated with an increase in clinical alloreactivity and a poorer outcome. The aim of the current study was to validate the effect of PIRCHE on HCT in an independent cohort provided by the CIBMTR. Materials and Methods: We selected the 10/10 or 9/10 high resolution matched donor/recipient pairs receiving HCT for hematological malignancy (AML, ALL, CML or MDS) between 1999-2012. A total of 3043 10/10 and 1234 9/10 matched unrelated donor transplantations were included. For the 9/10, high resolution HLA data were converted to the most likely unambiguous protein designation and PIRCHE-I (class I-presented) and –II (class II-presented) scores were calculated using the www.pirche.org website. All 9/10 pairs were stratified into three groups based upon their PIRCHE scores using the previously observed cutoff values. Statistical analyses were performed on overall survival (primary outcome) and disease free survival, transplant related mortality, aGVHD, Relapse, and cGvHD (secondary outcomes). Results: None of the primary and secondary outcome parameters differed significantly when comparing low versus intermediate or high PIRCHE-I or –II groups. Further analyses to explore the potential underlying factors that might obscure PIRCHE effects were executed. Subgroup analyses suggested potential PIRCHE-I effects on aGvHD within the ATG subgroup, MA conditioning subgroup and Caucasian subgroups. In the ATG subgroup, aGVHD II-IV HR increased with increasing PIRCHE-I numbers (HR-low = 1.07, HR-mid = 1.39 (P = .2473 compared with PIRCHE low), high = 1.72 (P = .0284 compared with PIRCHE low); ns). Similarly, aGVHD III-IV was higher in the PIRCHE-I mid group compared to the PIRCHE-I low group, HR-mid = 2.40 (P = .0092). The results of these subgroup analyses were not significant when correcting for multiple testing. Conclusions: PIRCHE was previously shown to be associated with transplant outcome in two European studies. The current study could not confirm this association in the North American CIBMTR cohort. Possibly, heterogeneity in the CIBMTR cohort with respect to race/ethnicity, conditioning regimen and GVHD prophylaxis treatment, as suggested by the subgroup analyses, obscures potential PIRCHE effects. Potentially, the group sizes are too small to show formal statistical significance after correction for multiple testing.",
@@ -41167,7 +41183,7 @@
       "fullTextUrl": null,
       "bestOpenAccessUrl": "https://doi.org/10.1016/j.bbmt.2016.12.064",
       "openAlexId": "https://openalex.org/W2590104313",
-      "openAlexType": "article",
+      "openAlexType": "conference-abstract",
       "crossrefType": "journal-article",
       "openAlexUrl": "https://openalex.org/W2590104313",
       "abstract": "Background: HLA-mismatches in hematopoietic stem-cell transplantation (HSCT) correlate with impaired overall survival (OS). We aimed at identifying permissible HLA-mismatches. To this end, we analyzed a novel computational method that identifies the number of Predicted Indirectly ReCognizable HLA-Epitopes (PIRCHE). PIRCHE are predicted peptides derived from the patient's mismatched-HLA molecules that can be presented by shared HLA. Methods: A Dutch multicenter cohort of 685 patients was retrospectively studied. PIRCHE numbers were determined either presented on HLA class-I (PIRCHE-I) or class-II (PIRCHE-II) for patients receiving a single HLA-mismatched (9/10) unrelated donor transplant (N = 249), using unambiguous high-resolution HLA-A, -B, -C, -DRB1 and -DQB1 typings. Patients were divided into three equal-sized groups according to their PIRCHE numbers (low, medium, and high). The clinical outcome of these groups was compared to a reference group of HLA-matched transplantations (N = 436). The primary endpoints were OS and non-relapse mortality (NRM). Findings: The group transplanted with low PIRCHE-I and -II had an OS (HR 1.33, P = .13) and an NRM (HR .90, P = .69) comparable with the 10/10 HLA-matched group. The medium with high PIRCHE-I or -II had significantly increased risks of mortality (HR 1.44, P = .009) and NRM (HR 1.47, P = .02). Moreover, PIRCHE numbers also dissected HLA mismatches into those with a significantly increased or comparable risk of progression-free survival and acute graft-versus-host disease as HLA-matched transplantations, whereas there were no differences in progression risk when comparing the PIRCHE groups with HLA-matched transplantations. Interpretation: This study suggests that the permissibility of HLA-mismatched transplantations may be predicted by PIRCHE numbers. In future, PIRCHE may provide a novel method for selection of HLA-mismatched donors.",
@@ -44066,7 +44082,7 @@
       "fullTextUrl": null,
       "bestOpenAccessUrl": "https://doi.org/10.1016/j.bbmt.2014.11.557",
       "openAlexId": "https://openalex.org/W2322632010",
-      "openAlexType": "article",
+      "openAlexType": "conference-abstract",
       "crossrefType": "journal-article",
       "openAlexUrl": "https://openalex.org/W2322632010",
       "abstract": "Unrelated Cord Blood Transplantation (UCBT) provides a curative therapy for patients with hematological malignancies (and a variety of benign disorders). HLA-mismatched UCBT is associated with improved leukemia control. The aim of this study was to investigate whether indirect recognition of the mismatched HLA provides an explanation for this improved graft-versus-leukemia (GVL) effect, and can be used to identify donors with optimal GVL properties without impacting probability on graft-versus-host disease (GVHD).",
@@ -44207,7 +44223,7 @@
       "fullTextUrl": null,
       "bestOpenAccessUrl": "https://doi.org/10.1016/j.bbmt.2013.12.218",
       "openAlexId": "https://openalex.org/W2122221803",
-      "openAlexType": "article",
+      "openAlexType": "conference-abstract",
       "crossrefType": "journal-article",
       "openAlexUrl": "https://openalex.org/W2122221803",
       "abstract": "HLA mismatches in hematopoietic stem-cell transplantation (HSCT) correlate with adverse outcome due to increased alloreactivity. Identification of permissible HLA-mismatches might be beneficial for donor selection when a 10/10 matched donor cannot be found.",
@@ -45574,7 +45590,7 @@
       "fullTextUrl": null,
       "bestOpenAccessUrl": null,
       "openAlexId": "https://openalex.org/W2160478249",
-      "openAlexType": "article",
+      "openAlexType": "conference-abstract",
       "crossrefType": "journal-article",
       "openAlexUrl": "https://openalex.org/W2160478249",
       "abstract": null,
@@ -46703,7 +46719,7 @@
       "fullTextUrl": null,
       "bestOpenAccessUrl": "https://doi.org/10.1016/j.bbmt.2012.11.090",
       "openAlexId": "https://openalex.org/W4243572623",
-      "openAlexType": "article",
+      "openAlexType": "conference-abstract",
       "crossrefType": "journal-article",
       "openAlexUrl": "https://openalex.org/W4243572623",
       "abstract": "Despite improvements in the last decade in the field of HSCT, acute graft versus host disease (aGVHD) remains a life-threatening complication of HSCT. In particular, the outcome of patients with severe steroid-resistant aGVHD is very poor. Therefore, it remains important to search for new therapeutic strategies.",
