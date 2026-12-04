@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0001-9441-1019",
-  "generatedAt": "2026-12-01T22:55:06.282Z",
+  "generatedAt": "2026-12-04T05:35:22.736Z",
   "source": "ORCID scholarly publications with verified Eric Spierings authorship; conference abstracts classified separately; enriched with Crossref, Europe PMC and OpenAlex metadata; curated conference abstracts verified against publisher, congress and institutional sources",
   "includedWorkTypes": [
     "book",
@@ -31,6 +31,133 @@
   },
   "count": 136,
   "publications": [
+    {
+      "putCode": 233314049,
+      "title": "Molecular mismatch load distribution in the United States is driven more by recipient genotype than regional donor pool composition",
+      "year": 2026,
+      "sortDate": "2026-12-00",
+      "journal": "Human Immunology",
+      "type": "journal-article",
+      "typeLabel": "Journal-Article",
+      "doi": "10.1016/j.humimm.2026.112104",
+      "pmid": "42963286",
+      "pmcid": null,
+      "url": "https://doi.org/10.1016/j.humimm.2026.112104",
+      "fullTextUrl": null,
+      "bestOpenAccessUrl": "https://doi.org/10.1016/j.humimm.2026.112104",
+      "openAlexId": "https://openalex.org/W7224948171",
+      "openAlexType": "article",
+      "crossrefType": "journal-article",
+      "openAlexUrl": "https://openalex.org/W7224948171",
+      "abstract": "Molecular HLA matching has been shown to more precisely predict organ transplantation outcome than antigen matching, which is still in use by major organ allocation programs. Although optimizing allocation for molecular matching promises increased utility of the scarce resource, it may introduce imbalances in access to transplantation, and may thus not be feasible for all patients given their corresponding local donor pool. To understand the impact of donor pool composition in different geographic regions of the United States, a simulation of PIRCHE-T2 and PIRCHE-B molecular mismatch load (MML) distributions has been performed. Although our data indicates regional variation of estimated molecular mismatch load, the effect appears to be more dependent on the patient HLA genotypes rather than the donor pool. Patient-specific differences in empirical cumulative MML distributions indicate a need for adjustment of histocompatibility-based allocation to prevent disadvantages of minorities. Simulations reflective of the entire allocation process are required to confirm allocation equity can be achieved whilst optimizing for MML.",
+      "authors": [
+        {
+          "name": "Matthias Niemann",
+          "orcid": "https://orcid.org/0000-0002-3514-9812",
+          "position": "first",
+          "corresponding": true,
+          "institutions": [
+            "Charité – Universitätsmedizin Berlin"
+          ]
+        },
+        {
+          "name": "Bram Gerritsen",
+          "orcid": "https://orcid.org/0000-0001-7065-3160",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": []
+        },
+        {
+          "name": "Benedict M. Matern",
+          "orcid": "https://orcid.org/0000-0002-9548-732X",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University Medical Center Utrecht"
+          ]
+        },
+        {
+          "name": "Taya Manion",
+          "orcid": "",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": []
+        },
+        {
+          "name": "Eric Spierings",
+          "orcid": "https://orcid.org/0000-0001-9441-1019",
+          "position": "middle",
+          "corresponding": false,
+          "institutions": [
+            "University Medical Center Utrecht"
+          ]
+        },
+        {
+          "name": "Matthew F. Cusick",
+          "orcid": "https://orcid.org/0000-0002-0383-9747",
+          "position": "last",
+          "corresponding": false,
+          "institutions": [
+            "University of Michigan"
+          ]
+        }
+      ],
+      "selfAuthorPositions": [
+        "middle"
+      ],
+      "volumeIssuePages": "vol. 87, no. 12, pp. 112104",
+      "categories": [
+        "matching",
+        "outcome"
+      ],
+      "primaryCategoryLabel": "Epitope matching",
+      "key": false,
+      "impactFactor": null,
+      "impactFactorSource": null,
+      "meshTerms": [],
+      "keywords": [
+        "organ allocation",
+        "histocompatibility",
+        "allocation equity",
+        "organ transplantation",
+        "regional variation"
+      ],
+      "openAlexTopics": [
+        {
+          "name": "Renal Transplantation Outcomes and Treatments",
+          "score": 0.5547000169754028
+        },
+        {
+          "name": "Organ Donation and Transplantation",
+          "score": 0.2053000032901764
+        },
+        {
+          "name": "Transplantation: Methods and Outcomes",
+          "score": 0.1738000065088272
+        }
+      ],
+      "citedByCount": 0,
+      "countsByYear": [],
+      "isOpenAccess": true,
+      "openAccessStatus": "hybrid",
+      "relatedOpenAlexWorks": [
+        "https://openalex.org/W7221612905",
+        "https://openalex.org/W7165365350",
+        "https://openalex.org/W2417799989",
+        "https://openalex.org/W2050440844",
+        "https://openalex.org/W3048478062",
+        "https://openalex.org/W4220837431",
+        "https://openalex.org/W2015699616",
+        "https://openalex.org/W2055180348",
+        "https://openalex.org/W2076791499",
+        "https://openalex.org/W4412851344"
+      ],
+      "abstractClassification": {
+        "decision": "include",
+        "confidence": "no-signal",
+        "reasons": []
+      }
+    },
     {
       "putCode": 227329515,
       "title": "Comprehensive In Vitro Profiling Demonstrates Successful Immune Evasion of Bioengineered Immune‐Shielded Heart Valves",
@@ -225,133 +352,6 @@
         "https://openalex.org/W2088864248",
         "https://openalex.org/W2970960761",
         "https://openalex.org/W2441008926"
-      ],
-      "abstractClassification": {
-        "decision": "include",
-        "confidence": "no-signal",
-        "reasons": []
-      }
-    },
-    {
-      "putCode": 233314049,
-      "title": "Molecular mismatch load distribution in the United States is driven more by recipient genotype than regional donor pool composition",
-      "year": 2026,
-      "sortDate": "2026-10-00",
-      "journal": "Human Immunology",
-      "type": "journal-article",
-      "typeLabel": "Journal-Article",
-      "doi": "10.1016/j.humimm.2026.112104",
-      "pmid": "42963286",
-      "pmcid": null,
-      "url": "https://doi.org/10.1016/j.humimm.2026.112104",
-      "fullTextUrl": null,
-      "bestOpenAccessUrl": "https://doi.org/10.1016/j.humimm.2026.112104",
-      "openAlexId": "https://openalex.org/W7224948171",
-      "openAlexType": "article",
-      "crossrefType": "journal-article",
-      "openAlexUrl": "https://openalex.org/W7224948171",
-      "abstract": "Molecular HLA matching has been shown to more precisely predict organ transplantation outcome than antigen matching, which is still in use by major organ allocation programs. Although optimizing allocation for molecular matching promises increased utility of the scarce resource, it may introduce imbalances in access to transplantation, and may thus not be feasible for all patients given their corresponding local donor pool. To understand the impact of donor pool composition in different geographic regions of the United States, a simulation of PIRCHE-T2 and PIRCHE-B molecular mismatch load (MML) distributions has been performed. Although our data indicates regional variation of estimated molecular mismatch load, the effect appears to be more dependent on the patient HLA genotypes rather than the donor pool. Patient-specific differences in empirical cumulative MML distributions indicate a need for adjustment of histocompatibility-based allocation to prevent disadvantages of minorities. Simulations reflective of the entire allocation process are required to confirm allocation equity can be achieved whilst optimizing for MML.",
-      "authors": [
-        {
-          "name": "Matthias Niemann",
-          "orcid": "https://orcid.org/0000-0002-3514-9812",
-          "position": "first",
-          "corresponding": true,
-          "institutions": [
-            "Charité – Universitätsmedizin Berlin"
-          ]
-        },
-        {
-          "name": "Bram Gerritsen",
-          "orcid": "https://orcid.org/0000-0001-7065-3160",
-          "position": "middle",
-          "corresponding": false,
-          "institutions": []
-        },
-        {
-          "name": "Benedict M. Matern",
-          "orcid": "https://orcid.org/0000-0002-9548-732X",
-          "position": "middle",
-          "corresponding": false,
-          "institutions": [
-            "University Medical Center Utrecht"
-          ]
-        },
-        {
-          "name": "Taya Manion",
-          "orcid": "",
-          "position": "middle",
-          "corresponding": false,
-          "institutions": []
-        },
-        {
-          "name": "Eric Spierings",
-          "orcid": "https://orcid.org/0000-0001-9441-1019",
-          "position": "middle",
-          "corresponding": false,
-          "institutions": [
-            "University Medical Center Utrecht"
-          ]
-        },
-        {
-          "name": "Matthew F. Cusick",
-          "orcid": "https://orcid.org/0000-0002-0383-9747",
-          "position": "last",
-          "corresponding": false,
-          "institutions": [
-            "University of Michigan"
-          ]
-        }
-      ],
-      "selfAuthorPositions": [
-        "middle"
-      ],
-      "volumeIssuePages": "pp. 112104",
-      "categories": [
-        "matching",
-        "outcome"
-      ],
-      "primaryCategoryLabel": "Epitope matching",
-      "key": false,
-      "impactFactor": null,
-      "impactFactorSource": null,
-      "meshTerms": [],
-      "keywords": [
-        "organ allocation",
-        "histocompatibility",
-        "allocation equity",
-        "organ transplantation",
-        "regional variation"
-      ],
-      "openAlexTopics": [
-        {
-          "name": "Renal Transplantation Outcomes and Treatments",
-          "score": 0.5547000169754028
-        },
-        {
-          "name": "Organ Donation and Transplantation",
-          "score": 0.2053000032901764
-        },
-        {
-          "name": "Transplantation: Methods and Outcomes",
-          "score": 0.1738000065088272
-        }
-      ],
-      "citedByCount": 0,
-      "countsByYear": [],
-      "isOpenAccess": true,
-      "openAccessStatus": "hybrid",
-      "relatedOpenAlexWorks": [
-        "https://openalex.org/W7221612905",
-        "https://openalex.org/W7165365350",
-        "https://openalex.org/W2417799989",
-        "https://openalex.org/W2050440844",
-        "https://openalex.org/W3048478062",
-        "https://openalex.org/W4220837431",
-        "https://openalex.org/W2015699616",
-        "https://openalex.org/W2055180348",
-        "https://openalex.org/W2076791499",
-        "https://openalex.org/W4412851344"
       ],
       "abstractClassification": {
         "decision": "include",
@@ -1736,8 +1736,8 @@
           ]
         },
         {
-          "name": "Alfred Joseph Tector",
-          "orcid": "https://orcid.org/0000-0002-9865-8382",
+          "name": "Matt Tector",
+          "orcid": "https://orcid.org/0009-0004-0994-9180",
           "position": "middle",
           "corresponding": false,
           "institutions": []
@@ -2540,11 +2540,11 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 24,
+      "citedByCount": 25,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 17
+          "cited_by_count": 18
         },
         {
           "year": 2025,
@@ -3318,11 +3318,11 @@
           "score": 0.1088000014424324
         }
       ],
-      "citedByCount": 13,
+      "citedByCount": 14,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 5
+          "cited_by_count": 6
         },
         {
           "year": 2025,
@@ -5513,7 +5513,7 @@
           "name": "Aridaman Pandit",
           "orcid": "https://orcid.org/0000-0003-2057-9737",
           "position": "middle",
-          "corresponding": false,
+          "corresponding": true,
           "institutions": [
             "Utrecht University",
             "University Medical Center Utrecht"
@@ -10766,11 +10766,11 @@
           "score": 0.031700000166893005
         }
       ],
-      "citedByCount": 119,
+      "citedByCount": 120,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 14
+          "cited_by_count": 15
         },
         {
           "year": 2025,
@@ -15414,9 +15414,7 @@
           "orcid": "https://orcid.org/0000-0001-7632-291X",
           "position": "middle",
           "corresponding": false,
-          "institutions": [
-            "American Red Cross"
-          ]
+          "institutions": []
         },
         {
           "name": "Cristina Navarrete",
@@ -15480,7 +15478,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Kuwait University",
             "Favaloro Foundation"
           ]
         },
@@ -15732,9 +15729,7 @@
           "orcid": "https://orcid.org/0000-0002-1201-3429",
           "position": "middle",
           "corresponding": false,
-          "institutions": [
-            "Fiona Stanley Hospital"
-          ]
+          "institutions": []
         },
         {
           "name": "Claudia A. Müller",
@@ -16424,11 +16419,11 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2022,
-          "cited_by_count": 8
+          "cited_by_count": 7
         },
         {
           "year": 2021,
@@ -17163,7 +17158,7 @@
       "pmcid": "PMC6159979",
       "url": "https://doi.org/10.1172/jci96107",
       "fullTextUrl": "https://europepmc.org/articles/PMC6159979",
-      "bestOpenAccessUrl": "http://europepmc.org/pmc/articles/PMC6159979",
+      "bestOpenAccessUrl": "https://europepmc.org/articles/PMC6159979",
       "openAlexId": "https://openalex.org/W2892128713",
       "openAlexType": "article",
       "crossrefType": "journal-article",
@@ -18299,8 +18294,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Erasmus MC",
-            "University Medical Center Utrecht"
+            "Erasmus MC"
           ]
         },
         {
@@ -19876,7 +19870,7 @@
           "score": 0.003100000089034438
         }
       ],
-      "citedByCount": 29,
+      "citedByCount": 30,
       "countsByYear": [
         {
           "year": 2026,
@@ -19884,7 +19878,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2024,
@@ -25821,11 +25815,11 @@
           "score": 0.006599999964237213
         }
       ],
-      "citedByCount": 135,
+      "citedByCount": 136,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2025,
@@ -26765,7 +26759,6 @@
           "position": "first",
           "corresponding": true,
           "institutions": [
-            "Leiden University Medical Center",
             "University Medical Center Utrecht"
           ]
         },
@@ -35245,7 +35238,7 @@
       "pmcid": "PMC173672",
       "url": "https://europepmc.org/articles/PMC173672",
       "fullTextUrl": "https://europepmc.org/articles/PMC173672",
-      "bestOpenAccessUrl": "http://europepmc.org/pmc/articles/PMC173672",
+      "bestOpenAccessUrl": "https://europepmc.org/articles/PMC173672",
       "openAlexId": "https://openalex.org/W1930612456",
       "openAlexType": "article",
       "crossrefType": "journal-article",
