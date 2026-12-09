@@ -36,9 +36,10 @@
       "recognition": "International",
       "academic": "Academic",
       "description": null,
-      "url": null,
-      "source": "User list; seminar date verified online",
-      "origin": "manual"
+      "url": "https://werfen-app.it/media/attachments/2025/10/03/agende_vilnius_transplant_a5_03.10.pdf",
+      "source": "Official Werfen seminar programme",
+      "origin": "manual",
+      "time": "16:30 to 17:00"
     },
     {
       "id": "1272ded60dd06d48",

@@ -3,7 +3,7 @@
   "orcid": "0000-0001-9441-1019",
   "generatedAt": "2026-12-04T05:35:22.736Z",
   "source": "Curated activities merged with ORCID conference presentations, conference papers and lectures",
-  "count": 74,
+  "count": 73,
   "activities": [
     {
       "id": "orcid-222698487",
@@ -329,21 +329,24 @@
       "orcidWorkType": "conference-presentation"
     },
     {
-      "id": "51d3daff146ee9fc",
+      "id": "orcid-222686751",
       "title": "HLA epitopes: lessons to be learned from the International HLA and Immunogenetics Workshop",
       "startDate": "2025-10-16",
       "endDate": null,
       "year": 2025,
-      "activityType": "Invited Lecture",
+      "activityType": "Conference presentation",
       "role": "Speaker",
-      "event": "1st HLA & Immunogenetics Seminar, Werfen",
+      "event": "1st HLA & Immunogenetics Seminar, Werfen. Vilnius, Lithuania",
       "location": "Vilnius, Lithuania",
       "recognition": "International",
       "academic": "Academic",
       "description": null,
-      "url": null,
-      "source": "User list; seminar date verified online",
-      "origin": "manual"
+      "url": "https://werfen-app.it/media/attachments/2025/10/03/agende_vilnius_transplant_a5_03.10.pdf",
+      "source": "Official Werfen seminar programme; ORCID Public API v3.0",
+      "origin": "manual+orcid",
+      "time": "16:30 to 17:00",
+      "orcidPutCode": 222686751,
+      "orcidWorkType": "conference-presentation"
     },
     {
       "id": "orcid-222710143",
@@ -362,25 +365,6 @@
       "source": "ORCID Public API v3.0",
       "origin": "orcid",
       "orcidPutCode": 222710143,
-      "orcidWorkType": "conference-presentation"
-    },
-    {
-      "id": "orcid-222686751",
-      "title": "HLA epitopes: lessons to be learned from the International HLA and Immunogenetics Workshop",
-      "startDate": "2025-04-16",
-      "endDate": null,
-      "year": 2025,
-      "activityType": "Conference presentation",
-      "role": "Speaker",
-      "event": "1st HLA & Immunogenetics Seminar, Werfen. Vilnius, Lithuania",
-      "location": null,
-      "recognition": null,
-      "academic": "Academic",
-      "description": null,
-      "url": null,
-      "source": "ORCID Public API v3.0",
-      "origin": "orcid",
-      "orcidPutCode": 222686751,
       "orcidWorkType": "conference-presentation"
     },
     {
