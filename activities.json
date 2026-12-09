@@ -3,7 +3,7 @@
   "orcid": "0000-0001-9441-1019",
   "generatedAt": "2026-12-04T05:35:22.736Z",
   "source": "Curated activities merged with ORCID conference presentations, conference papers and lectures",
-  "count": 75,
+  "count": 74,
   "activities": [
     {
       "id": "orcid-222698487",
@@ -426,32 +426,16 @@
       "activityType": "Conference presentation",
       "role": "Speaker",
       "event": "57th Annual Conference of the German Society for Transfusion Medicine and Immunohematology and 31st Annual Conference of the German Society for Immunogenetics. Dusseldorf, Germany",
-      "location": null,
-      "recognition": null,
-      "academic": "Academic",
-      "description": null,
-      "url": null,
-      "source": "ORCID Public API v3.0",
-      "origin": "orcid",
-      "orcidPutCode": 222686756,
-      "orcidWorkType": "conference-presentation"
-    },
-    {
-      "id": "046c998329d18348",
-      "title": "Unraveling T-Cell Epitopes in Organ Transplantation: Immunological Insights and Clinical Applications",
-      "startDate": "2024-09-11",
-      "endDate": null,
-      "year": 2024,
-      "activityType": "Keynote Lecture",
-      "role": "Speaker",
-      "event": "57th Annual Conference of the German Society for Transfusion Medicine and Immunohematology and 31st Annual Conference of the German Society for Immunogenetics",
       "location": "Düsseldorf, Germany",
       "recognition": "International",
       "academic": "Academic",
       "description": null,
-      "url": null,
-      "source": "User list; conference opening date verified online",
-      "origin": "manual"
+      "url": "https://programme.conventus.de/en/dgti-2024/program/program-points/98257649-8632-43cc-aa3c-58fc1e76f61a",
+      "source": "Official DGTI/DGI 2024 programme; ORCID Public API v3.0",
+      "origin": "manual+orcid",
+      "time": "13:30 to 14:00",
+      "orcidPutCode": 222686756,
+      "orcidWorkType": "conference-presentation"
     },
     {
       "id": "orcid-222686754",
