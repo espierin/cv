@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0001-9441-1019",
-  "generatedAt": "2026-12-04T05:35:22.736Z",
+  "generatedAt": "2026-12-11T21:12:09.871Z",
   "source": "ORCID scholarly publications with verified Eric Spierings authorship; conference abstracts classified separately; enriched with Crossref, Europe PMC and OpenAlex metadata; curated conference abstracts verified against publisher, congress and institutional sources",
   "includedWorkTypes": [
     "book",
@@ -114,7 +114,19 @@
       "key": false,
       "impactFactor": null,
       "impactFactorSource": null,
-      "meshTerms": [],
+      "meshTerms": [
+        "Humans",
+        "HLA Antigens",
+        "Histocompatibility Testing",
+        "Kidney Transplantation",
+        "Organ Transplantation",
+        "Histocompatibility",
+        "Genotype",
+        "Tissue Donors",
+        "Tissue and Organ Procurement",
+        "United States",
+        "Transplant Recipients"
+      ],
       "keywords": [
         "organ allocation",
         "histocompatibility",
@@ -402,7 +414,9 @@
           "orcid": "",
           "position": "middle",
           "corresponding": false,
-          "institutions": []
+          "institutions": [
+            "NHS Blood and Transplant"
+          ]
         },
         {
           "name": "James Robinson",
@@ -1676,7 +1690,6 @@
         "https://openalex.org/W7162477189",
         "https://openalex.org/W2161344148",
         "https://openalex.org/W1966444482",
-        "https://openalex.org/W7165174989",
         "https://openalex.org/W2992164653",
         "https://openalex.org/W2893111999",
         "https://openalex.org/W7159839484",
@@ -1757,8 +1770,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "NYU Langone Health",
-            "New York University"
+            "NYU Langone Health"
           ]
         },
         {
@@ -1767,8 +1779,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "NYU Langone Health",
-            "New York University"
+            "NYU Langone Health"
           ]
         },
         {
@@ -2076,11 +2087,11 @@
           "score": 0.0003000000142492354
         }
       ],
-      "citedByCount": 7,
+      "citedByCount": 8,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 5
+          "cited_by_count": 6
         },
         {
           "year": 2025,
@@ -2276,7 +2287,9 @@
           "orcid": "https://orcid.org/0000-0001-7568-2833",
           "position": "middle",
           "corresponding": false,
-          "institutions": []
+          "institutions": [
+            "Kyushu Hospital"
+          ]
         },
         {
           "name": "Toshihiro Miyamoto",
@@ -2540,15 +2553,15 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 25,
+      "citedByCount": 27,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 18
+          "cited_by_count": 19
         },
         {
           "year": 2025,
-          "cited_by_count": 7
+          "cited_by_count": 8
         }
       ],
       "isOpenAccess": true,
@@ -2840,7 +2853,8 @@
             "University of Copenhagen",
             "Hvidovre Hospital",
             "Copenhagen University Hospital",
-            "Rigshospitalet"
+            "Rigshospitalet",
+            "Capital Region of Denmark"
           ]
         },
         {
@@ -2879,7 +2893,8 @@
           "institutions": [
             "Hvidovre Hospital",
             "Copenhagen University Hospital",
-            "Rigshospitalet"
+            "Rigshospitalet",
+            "Capital Region of Denmark"
           ]
         },
         {
@@ -2909,7 +2924,8 @@
             "University of Copenhagen",
             "Hvidovre Hospital",
             "Copenhagen University Hospital",
-            "Rigshospitalet"
+            "Rigshospitalet",
+            "Capital Region of Denmark"
           ]
         },
         {
@@ -2973,7 +2989,7 @@
           "score": 0
         }
       ],
-      "citedByCount": 5,
+      "citedByCount": 6,
       "countsByYear": [
         {
           "year": 2026,
@@ -2981,7 +2997,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 3
+          "cited_by_count": 4
         }
       ],
       "isOpenAccess": true,
@@ -3088,6 +3104,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Hospital do Rim e Hipertensão",
             "Universidade Federal de São Paulo"
           ]
         },
@@ -3271,7 +3288,6 @@
           "corresponding": false,
           "institutions": [
             "University of North Carolina at Chapel Hill",
-            "University of North Carolina Health Care",
             "University of North Carolina Hospitals"
           ]
         },
@@ -3651,7 +3667,7 @@
           ]
         },
         {
-          "name": "M. Gelens",
+          "name": "Marielle A. C. J. Gelens",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -3676,7 +3692,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC"
           ]
         },
@@ -3686,7 +3701,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC"
           ]
         },
@@ -3802,6 +3816,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Rode Kruis-Vlaanderen",
             "KU Leuven"
           ]
         },
@@ -3886,7 +3901,7 @@
           "score": 0
         }
       ],
-      "citedByCount": 17,
+      "citedByCount": 18,
       "countsByYear": [
         {
           "year": 2026,
@@ -3894,7 +3909,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2024,
@@ -4200,7 +4215,7 @@
           ]
         },
         {
-          "name": "M. Gelens",
+          "name": "Marielle A. C. J. Gelens",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -4411,11 +4426,15 @@
           "score": 0
         }
       ],
-      "citedByCount": 2,
+      "citedByCount": 3,
       "countsByYear": [
         {
           "year": 2026,
           "cited_by_count": 2
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
         }
       ],
       "isOpenAccess": true,
@@ -4524,7 +4543,7 @@
           "score": 0.03909999877214432
         }
       ],
-      "citedByCount": 17,
+      "citedByCount": 18,
       "countsByYear": [
         {
           "year": 2026,
@@ -4532,7 +4551,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2024,
@@ -4668,11 +4687,11 @@
           "score": 0.003599999938160181
         }
       ],
-      "citedByCount": 2,
+      "citedByCount": 3,
       "countsByYear": [
         {
           "year": 2025,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2024,
@@ -5187,7 +5206,7 @@
           "score": 0.004000000189989805
         }
       ],
-      "citedByCount": 5,
+      "citedByCount": 4,
       "countsByYear": [
         {
           "year": 2025,
@@ -5199,7 +5218,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 2
+          "cited_by_count": 1
         }
       ],
       "isOpenAccess": true,
@@ -5573,11 +5592,11 @@
           "score": 0.012600000016391277
         }
       ],
-      "citedByCount": 14,
+      "citedByCount": 15,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2025,
@@ -5729,11 +5748,11 @@
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2025,
-          "cited_by_count": 3
+          "cited_by_count": 2
         },
         {
           "year": 2024,
@@ -5919,11 +5938,11 @@
           "score": 0.000699999975040555
         }
       ],
-      "citedByCount": 21,
+      "citedByCount": 22,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 7
+          "cited_by_count": 8
         },
         {
           "year": 2025,
@@ -6058,11 +6077,11 @@
           "score": 0.000699999975040555
         }
       ],
-      "citedByCount": 18,
+      "citedByCount": 19,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2025,
@@ -6265,7 +6284,7 @@
           "score": 0.006399999838322401
         }
       ],
-      "citedByCount": 15,
+      "citedByCount": 14,
       "countsByYear": [
         {
           "year": 2026,
@@ -6285,7 +6304,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 3
+          "cited_by_count": 2
         }
       ],
       "isOpenAccess": true,
@@ -6971,7 +6990,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Centre Hospitalier Universitaire de Montpellier",
             "Hôpital Lapeyronie",
             "Center for Research in Transplantation and Translational Immunology",
             "Université de Strasbourg",
@@ -6984,7 +7002,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Centre Hospitalier Universitaire de Montpellier",
             "Hôpital Lapeyronie",
             "Université de Strasbourg"
           ]
@@ -6995,7 +7012,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "University of Liège",
             "Hôpital Lapeyronie",
             "Centre Hospitalier Universitaire de Liège",
             "Université de Strasbourg"
@@ -7020,8 +7036,8 @@
             "Centre National de la Recherche Scientifique",
             "Université Toulouse III - Paul Sabatier",
             "Inserm",
+            "Hôpital Rangueil",
             "Institut Toulousain des Maladies Infectieuses et Inflammatoires",
-            "Université de Toulouse",
             "Université de Strasbourg",
             "KU Leuven"
           ]
@@ -7171,7 +7187,7 @@
           "score": 0.0005000000237487257
         }
       ],
-      "citedByCount": 66,
+      "citedByCount": 63,
       "countsByYear": [
         {
           "year": 2026,
@@ -7179,15 +7195,15 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 16
-        },
-        {
-          "year": 2024,
           "cited_by_count": 15
         },
         {
+          "year": 2024,
+          "cited_by_count": 14
+        },
+        {
           "year": 2023,
-          "cited_by_count": 16
+          "cited_by_count": 15
         },
         {
           "year": 2022,
@@ -7668,8 +7684,12 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 4,
+      "citedByCount": 5,
       "countsByYear": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        },
         {
           "year": 2025,
           "cited_by_count": 1
@@ -7826,7 +7846,7 @@
           "score": 0.010499999858438969
         }
       ],
-      "citedByCount": 17,
+      "citedByCount": 16,
       "countsByYear": [
         {
           "year": 2026,
@@ -7842,7 +7862,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 3
+          "cited_by_count": 2
         }
       ],
       "isOpenAccess": true,
@@ -8104,7 +8124,7 @@
           ]
         },
         {
-          "name": "M. Gelens",
+          "name": "Marielle A. C. J. Gelens",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -8351,7 +8371,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 22,
+      "citedByCount": 21,
       "countsByYear": [
         {
           "year": 2026,
@@ -8371,7 +8391,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 4
+          "cited_by_count": 3
         }
       ],
       "isOpenAccess": true,
@@ -8886,11 +8906,11 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 5
+          "cited_by_count": 6
         },
         {
           "year": 2024,
-          "cited_by_count": 9
+          "cited_by_count": 8
         },
         {
           "year": 2023,
@@ -9082,7 +9102,7 @@
           "score": 0
         }
       ],
-      "citedByCount": 17,
+      "citedByCount": 16,
       "countsByYear": [
         {
           "year": 2026,
@@ -9094,7 +9114,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 3
+          "cited_by_count": 2
         },
         {
           "year": 2023,
@@ -9505,7 +9525,7 @@
           "score": 0.0003000000142492354
         }
       ],
-      "citedByCount": 19,
+      "citedByCount": 18,
       "countsByYear": [
         {
           "year": 2026,
@@ -9525,7 +9545,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 5
+          "cited_by_count": 4
         },
         {
           "year": 2021,
@@ -9741,15 +9761,15 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 62,
+      "citedByCount": 61,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 10
+          "cited_by_count": 11
         },
         {
           "year": 2025,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2024,
@@ -9761,11 +9781,11 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 13
+          "cited_by_count": 12
         },
         {
           "year": 2021,
-          "cited_by_count": 5
+          "cited_by_count": 3
         }
       ],
       "isOpenAccess": true,
@@ -9905,7 +9925,7 @@
           "corresponding": false,
           "institutions": [
             "Inserm",
-            "Centre de Recherche en Cancérologie et Immunologie Intégrée Nantes Angers",
+            "Université Nantes Angers Le Mans",
             "Établissement Français du Sang",
             "Université de Strasbourg"
           ]
@@ -9916,8 +9936,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Leiden University Medical Center",
-            "Europdonor Foundation"
+            "Leiden University Medical Center"
           ]
         },
         {
@@ -9926,6 +9945,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Hovon",
             "Erasmus MC Cancer Institute"
           ]
         },
@@ -10627,7 +10647,7 @@
           "score": 0.11349999904632568
         }
       ],
-      "citedByCount": 62,
+      "citedByCount": 60,
       "countsByYear": [
         {
           "year": 2026,
@@ -10651,7 +10671,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 10
+          "cited_by_count": 8
         },
         {
           "year": 2020,
@@ -10766,7 +10786,7 @@
           "score": 0.031700000166893005
         }
       ],
-      "citedByCount": 120,
+      "citedByCount": 115,
       "countsByYear": [
         {
           "year": 2026,
@@ -10774,7 +10794,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 27
+          "cited_by_count": 28
         },
         {
           "year": 2024,
@@ -10786,11 +10806,11 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 24
+          "cited_by_count": 20
         },
         {
           "year": 2021,
-          "cited_by_count": 12
+          "cited_by_count": 10
         },
         {
           "year": 2020,
@@ -10856,8 +10876,10 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Harvard University",
             "Ragon Institute of MGH, MIT and Harvard",
-            "Frederick National Laboratory for Cancer Research"
+            "Frederick National Laboratory for Cancer Research",
+            "Massachusetts Institute of Technology"
           ]
         },
         {
@@ -11017,8 +11039,10 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Harvard University",
             "Ragon Institute of MGH, MIT and Harvard",
-            "Frederick National Laboratory for Cancer Research"
+            "Frederick National Laboratory for Cancer Research",
+            "Massachusetts Institute of Technology"
           ]
         },
         {
@@ -11830,15 +11854,15 @@
           "score": 0.00019999999494757503
         }
       ],
-      "citedByCount": 108,
+      "citedByCount": 107,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 22
+          "cited_by_count": 23
         },
         {
           "year": 2025,
-          "cited_by_count": 16
+          "cited_by_count": 15
         },
         {
           "year": 2024,
@@ -11850,7 +11874,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 19
+          "cited_by_count": 18
         },
         {
           "year": 2021,
@@ -11921,6 +11945,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -12182,7 +12207,7 @@
           ]
         },
         {
-          "name": "M. Gelens",
+          "name": "Marielle A. C. J. Gelens",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -12245,6 +12270,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -12255,6 +12281,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -12265,6 +12292,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -12336,6 +12364,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -12407,7 +12436,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 61,
+      "citedByCount": 60,
       "countsByYear": [
         {
           "year": 2026,
@@ -12415,7 +12444,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 6
+          "cited_by_count": 5
         },
         {
           "year": 2024,
@@ -12548,7 +12577,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Radboud University Nijmegen",
             "Radboud University Medical Center",
             "Radboud Institute for Molecular Life Sciences"
           ]
@@ -12559,7 +12587,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Radboud University Nijmegen",
             "Radboud University Medical Center",
             "Radboud Institute for Molecular Life Sciences"
           ]
@@ -12570,7 +12597,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Radboud University Nijmegen",
             "Radboud University Medical Center",
             "Radboud Institute for Molecular Life Sciences"
           ]
@@ -12772,7 +12798,7 @@
           ]
         },
         {
-          "name": "M. Gelens",
+          "name": "Marielle A. C. J. Gelens",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -12835,6 +12861,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -12845,6 +12872,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -12855,6 +12883,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -12865,6 +12894,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -12990,11 +13020,11 @@
           "score": 0.001500000013038516
         }
       ],
-      "citedByCount": 60,
+      "citedByCount": 50,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2025,
@@ -13006,15 +13036,15 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 9
+          "cited_by_count": 5
         },
         {
           "year": 2022,
-          "cited_by_count": 12
+          "cited_by_count": 11
         },
         {
           "year": 2021,
-          "cited_by_count": 11
+          "cited_by_count": 5
         },
         {
           "year": 2020,
@@ -13309,7 +13339,7 @@
           ]
         },
         {
-          "name": "M. Gelens",
+          "name": "Marielle A. C. J. Gelens",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -13544,7 +13574,7 @@
           "score": 0
         }
       ],
-      "citedByCount": 11,
+      "citedByCount": 10,
       "countsByYear": [
         {
           "year": 2026,
@@ -13560,7 +13590,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 4
+          "cited_by_count": 3
         },
         {
           "year": 2019,
@@ -13614,7 +13644,6 @@
           "corresponding": true,
           "institutions": [
             "Stanford Blood Center",
-            "Stanford Medicine",
             "Stanford University"
           ]
         },
@@ -13624,7 +13653,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "National Health Service",
             "NHS Blood and Transplant"
           ]
         },
@@ -13634,7 +13662,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "National Health Service",
             "NHS Blood and Transplant"
           ]
         },
@@ -13644,7 +13671,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "National Health Service",
             "NHS Blood and Transplant"
           ]
         },
@@ -13800,6 +13826,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "McGill Genome Centre",
             "McGill University and Génome Québec Innovation Centre",
             "McGill University"
           ]
@@ -13997,7 +14024,6 @@
           "corresponding": false,
           "institutions": [
             "Stanford Blood Center",
-            "Stanford Medicine",
             "Stanford University"
           ]
         }
@@ -14061,7 +14087,7 @@
           "score": 0.11659999936819077
         }
       ],
-      "citedByCount": 28,
+      "citedByCount": 27,
       "countsByYear": [
         {
           "year": 2026,
@@ -14081,7 +14107,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 7
+          "cited_by_count": 6
         },
         {
           "year": 2021,
@@ -14380,7 +14406,7 @@
           ]
         },
         {
-          "name": "M. Gelens",
+          "name": "Marielle A. C. J. Gelens",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -14650,7 +14676,6 @@
         "https://openalex.org/W2120149311",
         "https://openalex.org/W2737312829",
         "https://openalex.org/W3178482364",
-        "https://openalex.org/W4239558143",
         "https://openalex.org/W3124175211",
         "https://openalex.org/W2395162969",
         "https://openalex.org/W2944208717"
@@ -14688,7 +14713,8 @@
           "corresponding": false,
           "institutions": [
             "Amsterdam UMC",
-            "Vrije Universiteit Amsterdam"
+            "Vrije Universiteit Amsterdam",
+            "Amsterdam UMC Location Vrije Universiteit Amsterdam"
           ]
         },
         {
@@ -14698,7 +14724,8 @@
           "corresponding": false,
           "institutions": [
             "Amsterdam UMC",
-            "Vrije Universiteit Amsterdam"
+            "Vrije Universiteit Amsterdam",
+            "Amsterdam UMC Location Vrije Universiteit Amsterdam"
           ]
         },
         {
@@ -14708,7 +14735,8 @@
           "corresponding": false,
           "institutions": [
             "Amsterdam UMC",
-            "Vrije Universiteit Amsterdam"
+            "Vrije Universiteit Amsterdam",
+            "Amsterdam UMC Location Vrije Universiteit Amsterdam"
           ]
         },
         {
@@ -14727,7 +14755,8 @@
           "corresponding": true,
           "institutions": [
             "Amsterdam UMC",
-            "Vrije Universiteit Amsterdam"
+            "Vrije Universiteit Amsterdam",
+            "Amsterdam UMC Location Vrije Universiteit Amsterdam"
           ]
         }
       ],
@@ -14908,6 +14937,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Hovon",
             "Erasmus MC Cancer Institute"
           ]
         },
@@ -14966,6 +14996,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Erasmus MC",
             "Erasmus MC Cancer Institute",
             "Daniel den Hoed Kliniek"
           ]
@@ -15121,8 +15152,7 @@
           "position": "first",
           "corresponding": true,
           "institutions": [
-            "Stanford Blood Center",
-            "Stanford University"
+            "Stanford Blood Center"
           ]
         },
         {
@@ -15422,7 +15452,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "National Health Service",
             "NHS Blood and Transplant"
           ]
         },
@@ -15432,7 +15461,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "National Health Service",
             "NHS Blood and Transplant"
           ]
         },
@@ -15505,7 +15533,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "University of Chicago"
+            "University of Chicago Medical Center"
           ]
         },
         {
@@ -15514,7 +15542,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "University of Chicago"
+            "University of Chicago Medical Center"
           ]
         },
         {
@@ -15789,9 +15817,7 @@
           "orcid": "https://orcid.org/0000-0002-2276-3506",
           "position": "middle",
           "corresponding": false,
-          "institutions": [
-            "Stanford University"
-          ]
+          "institutions": []
         },
         {
           "name": "Steven J. Mack",
@@ -15807,7 +15833,6 @@
           "corresponding": false,
           "institutions": [
             "Stanford Blood Center",
-            "Stanford Medicine",
             "Stanford University"
           ]
         },
@@ -15818,7 +15843,6 @@
           "corresponding": false,
           "institutions": [
             "Stanford Blood Center",
-            "Stanford Medicine",
             "Stanford University"
           ]
         }
@@ -15973,7 +15997,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Radboud University Nijmegen",
             "Radboud University Medical Center",
             "Radboud Institute for Molecular Life Sciences"
           ]
@@ -15984,7 +16007,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Radboud University Nijmegen",
             "Radboud University Medical Center",
             "Radboud Institute for Molecular Life Sciences"
           ]
@@ -15995,7 +16017,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Radboud University Nijmegen",
             "Radboud University Medical Center",
             "Radboud Institute for Molecular Life Sciences"
           ]
@@ -16189,7 +16210,7 @@
           ]
         },
         {
-          "name": "M. Gelens",
+          "name": "Marielle A. C. J. Gelens",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -16254,6 +16275,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -16264,6 +16286,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -16274,6 +16297,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -16284,6 +16308,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -16403,7 +16428,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 43,
+      "citedByCount": 42,
       "countsByYear": [
         {
           "year": 2026,
@@ -16419,7 +16444,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 4
+          "cited_by_count": 3
         },
         {
           "year": 2022,
@@ -16539,7 +16564,7 @@
           "score": 0.0333000011742115
         }
       ],
-      "citedByCount": 19,
+      "citedByCount": 20,
       "countsByYear": [
         {
           "year": 2026,
@@ -16567,7 +16592,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2019,
@@ -16647,7 +16672,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Radboud University Nijmegen",
             "Radboud University Medical Center",
             "Radboud Institute for Molecular Life Sciences"
           ]
@@ -16658,7 +16682,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Radboud University Nijmegen",
             "Radboud University Medical Center",
             "Radboud Institute for Molecular Life Sciences"
           ]
@@ -16669,7 +16692,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Radboud University Nijmegen",
             "Radboud University Medical Center",
             "Radboud Institute for Molecular Life Sciences"
           ]
@@ -16881,7 +16903,7 @@
           ]
         },
         {
-          "name": "M. Gelens",
+          "name": "Marielle A. C. J. Gelens",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -16905,7 +16927,8 @@
           "corresponding": false,
           "institutions": [
             "Amsterdam UMC",
-            "Vrije Universiteit Amsterdam"
+            "Vrije Universiteit Amsterdam",
+            "Amsterdam UMC Location Vrije Universiteit Amsterdam"
           ]
         },
         {
@@ -16915,7 +16938,8 @@
           "corresponding": false,
           "institutions": [
             "Amsterdam UMC",
-            "Vrije Universiteit Amsterdam"
+            "Vrije Universiteit Amsterdam",
+            "Amsterdam UMC Location Vrije Universiteit Amsterdam"
           ]
         },
         {
@@ -16942,6 +16966,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -16952,6 +16977,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -16962,6 +16988,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -16972,6 +16999,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Amsterdam UMC Location University of Amsterdam",
             "Amsterdam UMC",
             "University of Amsterdam"
           ]
@@ -17091,7 +17119,7 @@
           "score": 0.00019999999494757503
         }
       ],
-      "citedByCount": 47,
+      "citedByCount": 46,
       "countsByYear": [
         {
           "year": 2026,
@@ -17099,7 +17127,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 8
+          "cited_by_count": 7
         },
         {
           "year": 2024,
@@ -17357,7 +17385,7 @@
           "score": 0.0010999999940395355
         }
       ],
-      "citedByCount": 134,
+      "citedByCount": 132,
       "countsByYear": [
         {
           "year": 2026,
@@ -17377,7 +17405,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 13
+          "cited_by_count": 12
         },
         {
           "year": 2021,
@@ -17385,7 +17413,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 19
+          "cited_by_count": 18
         },
         {
           "year": 2019,
@@ -17667,7 +17695,7 @@
           ]
         },
         {
-          "name": "M. Gelens",
+          "name": "Marielle A. C. J. Gelens",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -17886,7 +17914,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 84,
+      "citedByCount": 76,
       "countsByYear": [
         {
           "year": 2026,
@@ -17898,7 +17926,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 16
+          "cited_by_count": 8
         },
         {
           "year": 2023,
@@ -17906,11 +17934,11 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 12
+          "cited_by_count": 11
         },
         {
           "year": 2021,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2020,
@@ -17958,7 +17986,7 @@
       "pmcid": "PMC6115667",
       "url": "https://doi.org/10.1681/asn.2018020205",
       "fullTextUrl": "https://europepmc.org/articles/PMC6115667",
-      "bestOpenAccessUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/6115667",
+      "bestOpenAccessUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6115667/",
       "openAlexId": "https://openalex.org/W2884800739",
       "openAlexType": "article",
       "crossrefType": "journal-article",
@@ -18169,7 +18197,7 @@
           ]
         },
         {
-          "name": "M. Gelens",
+          "name": "Marielle A. C. J. Gelens",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -18393,7 +18421,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 32,
+      "citedByCount": 31,
       "countsByYear": [
         {
           "year": 2026,
@@ -18405,7 +18433,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 4
+          "cited_by_count": 3
         },
         {
           "year": 2022,
@@ -18457,7 +18485,7 @@
       "pmcid": "PMC5949374",
       "url": "https://doi.org/10.3238/arztebl.2018.0259",
       "fullTextUrl": "https://europepmc.org/articles/PMC5949374",
-      "bestOpenAccessUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/5949374",
+      "bestOpenAccessUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5949374/",
       "openAlexId": "https://openalex.org/W2797660590",
       "openAlexType": "article",
       "crossrefType": "journal-article",
@@ -18579,11 +18607,11 @@
           "score": 0.0003000000142492354
         }
       ],
-      "citedByCount": 20,
+      "citedByCount": 19,
       "countsByYear": [
         {
           "year": 2025,
-          "cited_by_count": 3
+          "cited_by_count": 2
         },
         {
           "year": 2024,
@@ -18715,7 +18743,7 @@
           "score": 0.07280000299215317
         }
       ],
-      "citedByCount": 59,
+      "citedByCount": 57,
       "countsByYear": [
         {
           "year": 2026,
@@ -18723,7 +18751,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2024,
@@ -18735,11 +18763,11 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 7
+          "cited_by_count": 6
         },
         {
           "year": 2021,
-          "cited_by_count": 6
+          "cited_by_count": 5
         },
         {
           "year": 2020,
@@ -18747,7 +18775,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 8
+          "cited_by_count": 7
         },
         {
           "year": 2018,
@@ -19032,7 +19060,7 @@
           ]
         },
         {
-          "name": "M. Gelens",
+          "name": "Marielle A. C. J. Gelens",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -19091,7 +19119,8 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Amsterdam UMC Location University of Amsterdam"
+            "Amsterdam UMC Location University of Amsterdam",
+            "Amsterdam UMC"
           ]
         },
         {
@@ -19100,7 +19129,8 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Amsterdam UMC Location University of Amsterdam"
+            "Amsterdam UMC Location University of Amsterdam",
+            "Amsterdam UMC"
           ]
         },
         {
@@ -19109,7 +19139,8 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Amsterdam UMC Location University of Amsterdam"
+            "Amsterdam UMC Location University of Amsterdam",
+            "Amsterdam UMC"
           ]
         },
         {
@@ -19118,7 +19149,8 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Amsterdam UMC Location University of Amsterdam"
+            "Amsterdam UMC Location University of Amsterdam",
+            "Amsterdam UMC"
           ]
         },
         {
@@ -19262,15 +19294,15 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 114,
+      "citedByCount": 110,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 10
+          "cited_by_count": 11
         },
         {
           "year": 2025,
-          "cited_by_count": 17
+          "cited_by_count": 19
         },
         {
           "year": 2024,
@@ -19282,11 +19314,11 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 17
+          "cited_by_count": 13
         },
         {
           "year": 2021,
-          "cited_by_count": 19
+          "cited_by_count": 16
         },
         {
           "year": 2020,
@@ -19681,15 +19713,15 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 213,
+      "citedByCount": 206,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 24
+          "cited_by_count": 25
         },
         {
           "year": 2025,
-          "cited_by_count": 33
+          "cited_by_count": 35
         },
         {
           "year": 2024,
@@ -19697,15 +19729,15 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 15
+          "cited_by_count": 14
         },
         {
           "year": 2022,
-          "cited_by_count": 28
+          "cited_by_count": 23
         },
         {
           "year": 2021,
-          "cited_by_count": 25
+          "cited_by_count": 22
         },
         {
           "year": 2020,
@@ -19713,7 +19745,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 20
+          "cited_by_count": 19
         },
         {
           "year": 2018,
@@ -19770,7 +19802,8 @@
           "position": "first",
           "corresponding": true,
           "institutions": [
-            "Amsterdam UMC Location University of Amsterdam"
+            "Amsterdam UMC Location University of Amsterdam",
+            "Amsterdam UMC"
           ]
         },
         {
@@ -19870,11 +19903,11 @@
           "score": 0.003100000089034438
         }
       ],
-      "citedByCount": 30,
+      "citedByCount": 31,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2025,
@@ -20437,7 +20470,7 @@
           "score": 0.03229999914765358
         }
       ],
-      "citedByCount": 59,
+      "citedByCount": 58,
       "countsByYear": [
         {
           "year": 2026,
@@ -20453,7 +20486,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 6
+          "cited_by_count": 5
         },
         {
           "year": 2022,
@@ -20812,7 +20845,9 @@
           "orcid": "",
           "position": "middle",
           "corresponding": false,
-          "institutions": []
+          "institutions": [
+            "Radboud University Medical Center"
+          ]
         },
         {
           "name": "Marc Bierings",
@@ -20976,7 +21011,7 @@
           "score": 0.00019999999494757503
         }
       ],
-      "citedByCount": 26,
+      "citedByCount": 24,
       "countsByYear": [
         {
           "year": 2025,
@@ -20988,7 +21023,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 4
+          "cited_by_count": 3
         },
         {
           "year": 2022,
@@ -21004,7 +21039,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 3
+          "cited_by_count": 2
         },
         {
           "year": 2018,
@@ -21176,7 +21211,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 6
+          "cited_by_count": 5
         },
         {
           "year": 2020,
@@ -21188,7 +21223,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2017,
@@ -21487,7 +21522,7 @@
           "score": 0.012799999676644802
         }
       ],
-      "citedByCount": 12,
+      "citedByCount": 11,
       "countsByYear": [
         {
           "year": 2025,
@@ -21499,7 +21534,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 2
+          "cited_by_count": 1
         },
         {
           "year": 2020,
@@ -21530,7 +21565,7 @@
         "https://openalex.org/W2775022799",
         "https://openalex.org/W3132560955",
         "https://openalex.org/W2612882697",
-        "https://openalex.org/W7098804280"
+        "https://openalex.org/W2035736475"
       ],
       "abstractClassification": {
         "decision": "include",
@@ -21609,7 +21644,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "University of Geneva",
             "University Hospital of Geneva"
           ]
         },
@@ -21726,7 +21760,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 6
+          "cited_by_count": 7
         },
         {
           "year": 2024,
@@ -21750,7 +21784,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 6
+          "cited_by_count": 5
         },
         {
           "year": 2018,
@@ -21798,7 +21832,7 @@
       "pmcid": "PMC5147017",
       "url": "https://europepmc.org/articles/PMC5147017",
       "fullTextUrl": "https://europepmc.org/articles/PMC5147017",
-      "bestOpenAccessUrl": "https://www.ncbi.nlm.nih.gov/pmc/articles/5147017",
+      "bestOpenAccessUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5147017/",
       "openAlexId": "https://openalex.org/W2511359521",
       "openAlexType": "article",
       "crossrefType": "journal-article",
@@ -21951,7 +21985,8 @@
           "corresponding": false,
           "institutions": [
             "Établissement Français du Sang",
-            "Université de Strasbourg"
+            "Université de Strasbourg",
+            "Nantes Université"
           ]
         },
         {
@@ -21970,6 +22005,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "Hovon",
             "Erasmus MC Cancer Institute"
           ]
         },
@@ -21980,7 +22016,6 @@
           "corresponding": false,
           "institutions": [
             "Inserm",
-            "Université de Lille",
             "Centre Hospitalier Universitaire de Lille",
             "Lille Inflammation Research International Center"
           ]
@@ -22002,6 +22037,7 @@
           "institutions": [
             "Centre National de la Recherche Scientifique",
             "Aix-Marseille Université",
+            "Établissement Français du Sang",
             "Anthropologie Bio-Culturelle, Droit, Éthique & Santé"
           ]
         },
@@ -22058,7 +22094,9 @@
           "orcid": "https://orcid.org/0000-0002-1169-7697",
           "position": "middle",
           "corresponding": false,
-          "institutions": []
+          "institutions": [
+            "Établissement Français du Sang"
+          ]
         },
         {
           "name": "Xavier Lafarge",
@@ -22095,8 +22133,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "IRCCS Ospedale San Raffaele",
-            "IRCCS San Raffaele Roma"
+            "IRCCS Ospedale San Raffaele"
           ]
         },
         {
@@ -22133,7 +22170,8 @@
           "institutions": [
             "Universitat Autònoma de Barcelona",
             "Hospital de Sant Pau",
-            "Josep Carreras Leukaemia Research Institute"
+            "Josep Carreras Leukaemia Research Institute",
+            "Institut de Recerca Sant Pau"
           ]
         },
         {
@@ -22272,7 +22310,6 @@
           "corresponding": false,
           "institutions": [
             "Inserm",
-            "Université de Lille",
             "Hôpital Edouard Herriot",
             "Lille Inflammation Research International Center"
           ]
@@ -22302,7 +22339,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Centre Hospitalier Universitaire de Bordeaux",
+            "Hôpital Cardiologique du Haut-Lévêque",
             "Hôpital Edouard Herriot"
           ]
         },
@@ -22357,7 +22394,7 @@
           "name": "Seiamak Bahram",
           "orcid": "https://orcid.org/0000-0002-6928-9952",
           "position": "last",
-          "corresponding": false,
+          "corresponding": true,
           "institutions": [
             "Inserm",
             "Hôpital Civil, Strasbourg",
@@ -22429,7 +22466,7 @@
           "score": 0.002099999925121665
         }
       ],
-      "citedByCount": 94,
+      "citedByCount": 93,
       "countsByYear": [
         {
           "year": 2026,
@@ -22449,7 +22486,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 5
+          "cited_by_count": 4
         },
         {
           "year": 2021,
@@ -22757,7 +22794,7 @@
           ]
         },
         {
-          "name": "M. Gelens",
+          "name": "Marielle A. C. J. Gelens",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -22967,7 +23004,7 @@
           "score": 0.012199999764561653
         }
       ],
-      "citedByCount": 19,
+      "citedByCount": 18,
       "countsByYear": [
         {
           "year": 2025,
@@ -22983,7 +23020,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 2
+          "cited_by_count": 1
         },
         {
           "year": 2021,
@@ -23244,7 +23281,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 9
+          "cited_by_count": 8
         },
         {
           "year": 2024,
@@ -23256,7 +23293,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 13
+          "cited_by_count": 14
         },
         {
           "year": 2021,
@@ -23333,7 +23370,6 @@
           "position": "first",
           "corresponding": false,
           "institutions": [
-            "Utrecht University",
             "Amsterdam UMC Location University of Amsterdam",
             "University Medical Center Utrecht",
             "National Institute for Public Health and the Environment"
@@ -23639,7 +23675,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 22,
+      "citedByCount": 21,
       "countsByYear": [
         {
           "year": 2026,
@@ -23667,7 +23703,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 5
+          "cited_by_count": 4
         },
         {
           "year": 2018,
@@ -23846,7 +23882,7 @@
           "score": 0.07090000063180923
         }
       ],
-      "citedByCount": 63,
+      "citedByCount": 61,
       "countsByYear": [
         {
           "year": 2026,
@@ -23866,7 +23902,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 6
+          "cited_by_count": 5
         },
         {
           "year": 2020,
@@ -23874,7 +23910,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 6
+          "cited_by_count": 5
         },
         {
           "year": 2018,
@@ -24065,7 +24101,8 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Amsterdam UMC Location University of Amsterdam"
+            "Amsterdam UMC Location University of Amsterdam",
+            "Amsterdam UMC"
           ]
         },
         {
@@ -24074,7 +24111,8 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Amsterdam UMC Location University of Amsterdam"
+            "Amsterdam UMC Location University of Amsterdam",
+            "Amsterdam UMC"
           ]
         },
         {
@@ -24190,7 +24228,7 @@
           "score": 0
         }
       ],
-      "citedByCount": 83,
+      "citedByCount": 82,
       "countsByYear": [
         {
           "year": 2026,
@@ -24226,7 +24264,7 @@
         },
         {
           "year": 2018,
-          "cited_by_count": 12
+          "cited_by_count": 11
         },
         {
           "year": 2017,
@@ -24550,6 +24588,7 @@
             "The Netherlands Cancer Institute",
             "University Medical Center Utrecht",
             "Sanquin",
+            "Amsterdam UMC",
             "University of Amsterdam"
           ]
         }
@@ -24999,7 +25038,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 41,
+      "citedByCount": 40,
       "countsByYear": [
         {
           "year": 2026,
@@ -25027,7 +25066,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 7
+          "cited_by_count": 6
         },
         {
           "year": 2018,
@@ -25474,7 +25513,7 @@
           ]
         },
         {
-          "name": "M. Gelens",
+          "name": "Marielle A. C. J. Gelens",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -25564,7 +25603,7 @@
           ]
         },
         {
-          "name": "A. J. Hoitsma",
+          "name": "Andries J. Hoitsma",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -25666,7 +25705,7 @@
           "score": 0.0012000000569969416
         }
       ],
-      "citedByCount": 31,
+      "citedByCount": 28,
       "countsByYear": [
         {
           "year": 2025,
@@ -25674,7 +25713,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 2
+          "cited_by_count": 1
         },
         {
           "year": 2023,
@@ -25682,11 +25721,11 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 3
+          "cited_by_count": 2
         },
         {
           "year": 2021,
-          "cited_by_count": 5
+          "cited_by_count": 4
         },
         {
           "year": 2020,
@@ -25815,7 +25854,7 @@
           "score": 0.006599999964237213
         }
       ],
-      "citedByCount": 136,
+      "citedByCount": 131,
       "countsByYear": [
         {
           "year": 2026,
@@ -25823,7 +25862,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 12
+          "cited_by_count": 11
         },
         {
           "year": 2024,
@@ -25831,23 +25870,23 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 13
-        },
-        {
-          "year": 2022,
-          "cited_by_count": 4
-        },
-        {
-          "year": 2021,
           "cited_by_count": 14
         },
         {
+          "year": 2022,
+          "cited_by_count": 3
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 12
+        },
+        {
           "year": 2020,
-          "cited_by_count": 11
+          "cited_by_count": 10
         },
         {
           "year": 2019,
-          "cited_by_count": 13
+          "cited_by_count": 12
         },
         {
           "year": 2018,
@@ -25979,7 +26018,7 @@
           "score": 0.057999998331069946
         }
       ],
-      "citedByCount": 30,
+      "citedByCount": 29,
       "countsByYear": [
         {
           "year": 2026,
@@ -26007,7 +26046,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 5
+          "cited_by_count": 4
         },
         {
           "year": 2018,
@@ -26150,7 +26189,7 @@
           "score": 0.03020000085234642
         }
       ],
-      "citedByCount": 107,
+      "citedByCount": 104,
       "countsByYear": [
         {
           "year": 2026,
@@ -26170,11 +26209,11 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 6
+          "cited_by_count": 5
         },
         {
           "year": 2021,
-          "cited_by_count": 13
+          "cited_by_count": 12
         },
         {
           "year": 2020,
@@ -26182,7 +26221,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 8
+          "cited_by_count": 7
         },
         {
           "year": 2018,
@@ -26452,8 +26491,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Maastricht University Medical Centre",
-            "Maastricht University"
+            "Maastricht University Medical Centre"
           ]
         },
         {
@@ -26596,8 +26634,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Maastricht University Medical Centre",
-            "Maastricht University"
+            "Maastricht University Medical Centre"
           ]
         },
         {
@@ -26759,6 +26796,7 @@
           "position": "first",
           "corresponding": true,
           "institutions": [
+            "Leiden University Medical Center",
             "University Medical Center Utrecht"
           ]
         },
@@ -26833,7 +26871,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Radboud University Nijmegen",
             "Radboud University Medical Center"
           ]
         },
@@ -26852,8 +26889,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Johns Hopkins University",
-            "Johns Hopkins Medicine"
+            "Johns Hopkins University"
           ]
         },
         {
@@ -26872,8 +26908,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Innsbruck Medical University",
-            "Universität Innsbruck"
+            "Innsbruck Medical University"
           ]
         },
         {
@@ -26910,7 +26945,8 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Centre National de la Recherche Scientifique"
+            "Centre National de la Recherche Scientifique",
+            "Établissement Français du Sang"
           ]
         },
         {
@@ -27062,7 +27098,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 111,
+      "citedByCount": 112,
       "countsByYear": [
         {
           "year": 2026,
@@ -27090,7 +27126,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 9
+          "cited_by_count": 10
         },
         {
           "year": 2019,
@@ -27352,6 +27388,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "National Research Council",
             "Organ Transplantation and Immunology Institute"
           ]
         },
@@ -27399,8 +27436,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Innsbruck Medical University",
-            "Universität Innsbruck"
+            "Innsbruck Medical University"
           ]
         },
         {
@@ -27978,11 +28014,11 @@
           "score": 0.00039999998989515007
         }
       ],
-      "citedByCount": 130,
+      "citedByCount": 126,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 13
+          "cited_by_count": 14
         },
         {
           "year": 2025,
@@ -27990,11 +28026,11 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 19
+          "cited_by_count": 17
         },
         {
           "year": 2023,
-          "cited_by_count": 6
+          "cited_by_count": 5
         },
         {
           "year": 2022,
@@ -28002,7 +28038,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 13
+          "cited_by_count": 12
         },
         {
           "year": 2020,
@@ -28010,7 +28046,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 12
+          "cited_by_count": 11
         },
         {
           "year": 2018,
@@ -28115,7 +28151,8 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Amsterdam UMC Location University of Amsterdam"
+            "Amsterdam UMC Location University of Amsterdam",
+            "Amsterdam UMC"
           ]
         },
         {
@@ -28151,7 +28188,8 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Amsterdam UMC Location University of Amsterdam"
+            "Amsterdam UMC Location University of Amsterdam",
+            "Amsterdam UMC"
           ]
         },
         {
@@ -28312,7 +28350,6 @@
       "openAccessStatus": "hybrid",
       "relatedOpenAlexWorks": [
         "https://openalex.org/W2530035443",
-        "https://openalex.org/W7098583599",
         "https://openalex.org/W2276388229",
         "https://openalex.org/W2197221415",
         "https://openalex.org/W100720535",
@@ -28386,7 +28423,9 @@
           "orcid": "https://orcid.org/0000-0002-1201-3429",
           "position": "middle",
           "corresponding": false,
-          "institutions": []
+          "institutions": [
+            "Établissement Français du Sang"
+          ]
         },
         {
           "name": "Anne Mary Dickinson",
@@ -28402,7 +28441,9 @@
           "orcid": "https://orcid.org/0000-0002-1169-7697",
           "position": "middle",
           "corresponding": false,
-          "institutions": []
+          "institutions": [
+            "Établissement Français du Sang"
+          ]
         },
         {
           "name": "Katharina Fleischhauer",
@@ -28459,7 +28500,9 @@
           "orcid": "https://orcid.org/0000-0002-7271-8252",
           "position": "middle",
           "corresponding": false,
-          "institutions": []
+          "institutions": [
+            "University of Minnesota Medical Center"
+          ]
         },
         {
           "name": "Eric Spierings",
@@ -28558,7 +28601,7 @@
           "score": 0.002400000113993883
         }
       ],
-      "citedByCount": 37,
+      "citedByCount": 36,
       "countsByYear": [
         {
           "year": 2026,
@@ -28574,7 +28617,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 2
+          "cited_by_count": 1
         },
         {
           "year": 2021,
@@ -29355,6 +29398,7 @@
           "corresponding": false,
           "institutions": [
             "Erasmus MC",
+            "Hovon",
             "Daniel den Hoed Kliniek"
           ]
         },
@@ -29400,7 +29444,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Radboud University Nijmegen",
             "Radboud University Medical Center"
           ]
         },
@@ -29937,7 +29980,8 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Stanford Medicine"
+            "Stanford Medicine",
+            "Stanford University"
           ]
         },
         {
@@ -29995,7 +30039,8 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Stanford Medicine"
+            "Stanford Medicine",
+            "Stanford University"
           ]
         },
         {
@@ -30057,11 +30102,11 @@
           "score": 0.00039999998989515007
         }
       ],
-      "citedByCount": 44,
+      "citedByCount": 46,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2025,
@@ -30549,6 +30594,7 @@
             "Centre National de la Recherche Scientifique",
             "Université Joseph Fourier",
             "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+            "CEA Grenoble",
             "Institut de Biologie Structurale"
           ]
         },
@@ -30561,6 +30607,7 @@
             "Centre National de la Recherche Scientifique",
             "Université Joseph Fourier",
             "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+            "CEA Grenoble",
             "Institut de Biologie Structurale"
           ]
         },
@@ -30600,6 +30647,7 @@
             "Centre National de la Recherche Scientifique",
             "Université Joseph Fourier",
             "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+            "CEA Grenoble",
             "Institut de Biologie Structurale"
           ]
         },
@@ -30612,6 +30660,7 @@
             "Centre National de la Recherche Scientifique",
             "Université Joseph Fourier",
             "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+            "CEA Grenoble",
             "Institut de Biologie Structurale"
           ]
         },
@@ -30642,6 +30691,7 @@
             "Centre National de la Recherche Scientifique",
             "Université Joseph Fourier",
             "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+            "CEA Grenoble",
             "Institut de Biologie Structurale"
           ]
         },
@@ -31114,6 +31164,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
+            "National Research Council",
             "Organ Transplantation and Immunology Institute"
           ]
         },
@@ -31199,8 +31250,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Innsbruck Medical University",
-            "Universität Innsbruck"
+            "Innsbruck Medical University"
           ]
         },
         {
@@ -31218,8 +31268,7 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Johns Hopkins University",
-            "Johns Hopkins Medicine"
+            "Johns Hopkins University"
           ]
         },
         {
@@ -31447,14 +31496,10 @@
           "score": 0.06449999660253525
         }
       ],
-      "citedByCount": 90,
+      "citedByCount": 89,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 1
-        },
-        {
-          "year": 2023,
           "cited_by_count": 1
         },
         {
@@ -31936,11 +31981,11 @@
           "score": 0.0013000000035390258
         }
       ],
-      "citedByCount": 65,
+      "citedByCount": 64,
       "countsByYear": [
         {
           "year": 2022,
-          "cited_by_count": 5
+          "cited_by_count": 4
         },
         {
           "year": 2021,
@@ -32072,7 +32117,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Hospices Civils de Lyon",
             "Hôpital Debrousse"
           ]
         },
@@ -32098,7 +32142,6 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Hospices Civils de Lyon",
             "Hôpital Debrousse"
           ]
         },
@@ -32134,7 +32177,8 @@
           "corresponding": true,
           "institutions": [
             "Hospices Civils de Lyon",
-            "Établissement Français du Sang"
+            "Établissement Français du Sang",
+            "bioMérieux (France)"
           ]
         }
       ],
@@ -32295,8 +32339,8 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "National Cancer Institute",
-            "University of Duisburg-Essen"
+            "Essen University Hospital",
+            "National Cancer Institute"
           ]
         },
         {
@@ -32968,8 +33012,12 @@
           "score": 0.01730000041425228
         }
       ],
-      "citedByCount": 41,
+      "citedByCount": 43,
       "countsByYear": [
+        {
+          "year": 2024,
+          "cited_by_count": 1
+        },
         {
           "year": 2017,
           "cited_by_count": 1
@@ -32992,7 +33040,7 @@
         },
         {
           "year": 2012,
-          "cited_by_count": 4
+          "cited_by_count": 5
         }
       ],
       "isOpenAccess": true,
@@ -33120,19 +33168,19 @@
           "score": 0.005900000222027302
         }
       ],
-      "citedByCount": 93,
+      "citedByCount": 92,
       "countsByYear": [
         {
           "year": 2025,
           "cited_by_count": 1
         },
         {
-          "year": 2023,
-          "cited_by_count": 2
+          "year": 2024,
+          "cited_by_count": 1
         },
         {
           "year": 2022,
-          "cited_by_count": 4
+          "cited_by_count": 3
         },
         {
           "year": 2021,
@@ -33331,7 +33379,7 @@
           "score": 0.07509999722242355
         }
       ],
-      "citedByCount": 140,
+      "citedByCount": 139,
       "countsByYear": [
         {
           "year": 2026,
@@ -33375,7 +33423,7 @@
         },
         {
           "year": 2015,
-          "cited_by_count": 11
+          "cited_by_count": 10
         },
         {
           "year": 2014,
@@ -33672,7 +33720,7 @@
           "score": 0.2062000036239624
         }
       ],
-      "citedByCount": 123,
+      "citedByCount": 122,
       "countsByYear": [
         {
           "year": 2026,
@@ -33680,7 +33728,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 5
+          "cited_by_count": 3
         },
         {
           "year": 2022,
@@ -33720,7 +33768,7 @@
         },
         {
           "year": 2012,
-          "cited_by_count": 9
+          "cited_by_count": 10
         }
       ],
       "isOpenAccess": false,
@@ -33914,7 +33962,7 @@
           "score": 0.002300000051036477
         }
       ],
-      "citedByCount": 168,
+      "citedByCount": 170,
       "countsByYear": [
         {
           "year": 2026,
@@ -33922,6 +33970,10 @@
         },
         {
           "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
           "cited_by_count": 1
         },
         {
@@ -33950,7 +34002,7 @@
         },
         {
           "year": 2017,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2016,
@@ -34171,7 +34223,8 @@
           "position": "middle",
           "corresponding": false,
           "institutions": [
-            "Louisiana State University"
+            "Louisiana State University",
+            "National Hansen's Disease Program"
           ]
         },
         {
@@ -34252,7 +34305,7 @@
           "score": 0
         }
       ],
-      "citedByCount": 85,
+      "citedByCount": 86,
       "countsByYear": [
         {
           "year": 2025,
@@ -34268,7 +34321,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2021,
@@ -34520,7 +34573,7 @@
           "score": 0
         }
       ],
-      "citedByCount": 81,
+      "citedByCount": 82,
       "countsByYear": [
         {
           "year": 2026,
@@ -41992,7 +42045,7 @@
         "https://openalex.org/W2998907952",
         "https://openalex.org/W2888921960",
         "https://openalex.org/W4392136980",
-        "https://openalex.org/W7098804280",
+        "https://openalex.org/W2035736475",
         "https://openalex.org/W3132560955",
         "https://openalex.org/W4401919615",
         "https://openalex.org/W2775022799",
@@ -44132,8 +44185,12 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 2,
+      "citedByCount": 3,
       "countsByYear": [
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
         {
           "year": 2024,
           "cited_by_count": 2
