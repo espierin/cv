@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0001-9441-1019",
-  "generatedAt": "2026-12-11T21:12:09.871Z",
+  "generatedAt": "2026-12-18T10:41:40.354Z",
   "source": "ORCID scholarly publications with verified Eric Spierings authorship; conference abstracts classified separately; enriched with Crossref, Europe PMC and OpenAlex metadata; curated conference abstracts verified against publisher, congress and institutional sources",
   "includedWorkTypes": [
     "book",
@@ -40,7 +40,7 @@
       "type": "journal-article",
       "typeLabel": "Journal-Article",
       "doi": "10.1016/j.humimm.2026.112104",
-      "pmid": "42963286",
+      "pmid": null,
       "pmcid": null,
       "url": "https://doi.org/10.1016/j.humimm.2026.112104",
       "fullTextUrl": null,
@@ -114,19 +114,7 @@
       "key": false,
       "impactFactor": null,
       "impactFactorSource": null,
-      "meshTerms": [
-        "Humans",
-        "HLA Antigens",
-        "Histocompatibility Testing",
-        "Kidney Transplantation",
-        "Organ Transplantation",
-        "Histocompatibility",
-        "Genotype",
-        "Tissue Donors",
-        "Tissue and Organ Procurement",
-        "United States",
-        "Transplant Recipients"
-      ],
+      "meshTerms": [],
       "keywords": [
         "organ allocation",
         "histocompatibility",
@@ -179,10 +167,10 @@
       "type": "journal-article",
       "typeLabel": "Journal-Article",
       "doi": "10.1002/adhm.71737",
-      "pmid": "42765550",
-      "pmcid": "PMC13691386",
+      "pmid": null,
+      "pmcid": null,
       "url": "https://doi.org/10.1002/adhm.71737",
-      "fullTextUrl": "https://europepmc.org/articles/PMC13691386",
+      "fullTextUrl": null,
       "bestOpenAccessUrl": "https://doi.org/10.1002/adhm.71737",
       "openAlexId": "https://openalex.org/W7213878845",
       "openAlexType": "article",
@@ -316,16 +304,7 @@
       "key": false,
       "impactFactor": null,
       "impactFactorSource": null,
-      "meshTerms": [
-        "Heart Valves",
-        "Leukocytes, Mononuclear",
-        "Killer Cells, Natural",
-        "Humans",
-        "Lentivirus",
-        "Gene Expression Profiling",
-        "Heart Valve Prosthesis",
-        "Immune Evasion"
-      ],
+      "meshTerms": [],
       "keywords": [
         "immune evasion",
         "lentiviral gene delivery",
@@ -381,9 +360,9 @@
       "typeLabel": "Journal-Article",
       "doi": "10.1111/tan.70725",
       "pmid": "42007733",
-      "pmcid": "PMC13094400",
+      "pmcid": null,
       "url": "https://doi.org/10.1111/tan.70725",
-      "fullTextUrl": "https://europepmc.org/articles/PMC13094400",
+      "fullTextUrl": null,
       "bestOpenAccessUrl": "https://doi.org/10.1111/tan.70725",
       "openAlexId": "https://openalex.org/W7154974896",
       "openAlexType": "review",
@@ -496,15 +475,7 @@
       "key": true,
       "impactFactor": 5,
       "impactFactorSource": "Configured manually",
-      "meshTerms": [
-        "Humans",
-        "HLA Antigens",
-        "Histocompatibility Testing",
-        "Genotype",
-        "Quality Control",
-        "Genotyping Techniques",
-        "Laboratories, Clinical"
-      ],
+      "meshTerms": [],
       "keywords": [
         "HLA typing",
         "laboratory data management",
@@ -567,10 +538,10 @@
       "type": "journal-article",
       "typeLabel": "Journal-Article",
       "doi": "10.1111/tan.70693",
-      "pmid": "42261830",
-      "pmcid": "PMC13060008",
+      "pmid": null,
+      "pmcid": null,
       "url": "https://doi.org/10.1111/tan.70693",
-      "fullTextUrl": "https://europepmc.org/articles/PMC13060008",
+      "fullTextUrl": null,
       "bestOpenAccessUrl": "https://doi.org/10.1111/tan.70693",
       "openAlexId": "https://openalex.org/W7151842473",
       "openAlexType": "article",
@@ -684,14 +655,7 @@
       "key": false,
       "impactFactor": 5,
       "impactFactorSource": null,
-      "meshTerms": [
-        "Humans",
-        "HLA Antigens",
-        "Histocompatibility Testing",
-        "Immunogenetics",
-        "Genotype",
-        "Phenotype"
-      ],
+      "meshTerms": [],
       "keywords": [
         "HLA phenotyping",
         "HLA antibodies",
@@ -745,10 +709,10 @@
       "type": "journal-article",
       "typeLabel": "Journal-Article",
       "doi": "10.3389/ti.2026.15423",
-      "pmid": "41858495",
-      "pmcid": "PMC12995821",
+      "pmid": null,
+      "pmcid": null,
       "url": "https://doi.org/10.3389/ti.2026.15423",
-      "fullTextUrl": "https://europepmc.org/articles/PMC12995821",
+      "fullTextUrl": null,
       "bestOpenAccessUrl": "https://doi.org/10.3389/ti.2026.15423",
       "openAlexId": "https://openalex.org/W7133521944",
       "openAlexType": "article",
@@ -895,7 +859,7 @@
           ]
         },
         {
-          "name": "Claudia Ranzijn",
+          "name": "Claudia M. Ranzijn",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -975,28 +939,13 @@
       ],
       "volumeIssuePages": "vol. 39, pp. 15423",
       "categories": [
-        "matching",
         "outcome"
       ],
-      "primaryCategoryLabel": "Epitope matching",
+      "primaryCategoryLabel": "Outcome",
       "key": false,
       "impactFactor": null,
       "impactFactorSource": null,
-      "meshTerms": [
-        "Humans",
-        "Blood Group Incompatibility",
-        "ABO Blood-Group System",
-        "HLA Antigens",
-        "Histocompatibility Testing",
-        "Kidney Transplantation",
-        "Monte Carlo Method",
-        "Retrospective Studies",
-        "Algorithms",
-        "Living Donors",
-        "Tissue and Organ Procurement",
-        "Netherlands",
-        "Female"
-      ],
+      "meshTerms": [],
       "keywords": [
         "organ allocation algorithms",
         "highly sensitized patients",
@@ -1055,9 +1004,9 @@
       "typeLabel": "Journal-Article",
       "doi": "10.3389/fimmu.2026.1713932",
       "pmid": "41737233",
-      "pmcid": "PMC12926155",
+      "pmcid": null,
       "url": "https://europepmc.org/articles/PMC12926155",
-      "fullTextUrl": "https://europepmc.org/articles/PMC12926155",
+      "fullTextUrl": null,
       "bestOpenAccessUrl": "https://doi.org/10.3389/fimmu.2026.1713932",
       "openAlexId": "https://openalex.org/W7128363087",
       "openAlexType": "article",
@@ -1166,20 +1115,7 @@
       "key": false,
       "impactFactor": 7,
       "impactFactorSource": null,
-      "meshTerms": [
-        "T-Lymphocytes",
-        "Humans",
-        "Cytomegalovirus",
-        "Cytomegalovirus Infections",
-        "HLA-B Antigens",
-        "Kidney Transplantation",
-        "Retrospective Studies",
-        "Graft Rejection",
-        "Adult",
-        "Middle Aged",
-        "Female",
-        "Male"
-      ],
+      "meshTerms": [],
       "keywords": [
         "CMV serostatus",
         "T cell-mediated rejection",
@@ -7507,11 +7443,11 @@
           "score": 0.05460000038146973
         }
       ],
-      "citedByCount": 63,
+      "citedByCount": 64,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 10
+          "cited_by_count": 11
         },
         {
           "year": 2025,
@@ -8471,7 +8407,7 @@
           ]
         },
         {
-          "name": "Jens B. Bosse",
+          "name": "Jens Bernhard Bosse",
           "orcid": "https://orcid.org/0000-0001-7252-5541",
           "position": "middle",
           "corresponding": false,
@@ -9173,7 +9109,7 @@
           ]
         },
         {
-          "name": "Steven J. Mack",
+          "name": "Steven John Mack",
           "orcid": "https://orcid.org/0000-0001-9820-9547",
           "position": "middle",
           "corresponding": false,
@@ -11246,7 +11182,7 @@
           "institutions": []
         },
         {
-          "name": "Helen Campbell",
+          "name": "Campbell H.",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -11429,7 +11365,7 @@
           "institutions": []
         },
         {
-          "name": "Mike Haagenson",
+          "name": "Haagenson M.",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -11450,7 +11386,7 @@
           "institutions": []
         },
         {
-          "name": "Ian Humphreys",
+          "name": "Humphreys I.",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -11466,7 +11402,7 @@
           "institutions": []
         },
         {
-          "name": "Mickey Koh",
+          "name": "Mickey B. C. Koh",
           "orcid": "https://orcid.org/0000-0002-4368-2502",
           "position": "middle",
           "corresponding": false,
@@ -11580,7 +11516,7 @@
           "institutions": []
         },
         {
-          "name": "Jacob Passweg",
+          "name": "Passweg J.",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -15371,7 +15307,7 @@
           ]
         },
         {
-          "name": "Damian Goodridge",
+          "name": "Damian M. Goodridge",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -15820,7 +15756,7 @@
           "institutions": []
         },
         {
-          "name": "Steven J. Mack",
+          "name": "Steven John Mack",
           "orcid": "https://orcid.org/0000-0001-9820-9547",
           "position": "middle",
           "corresponding": false,
@@ -16564,7 +16500,7 @@
           "score": 0.0333000011742115
         }
       ],
-      "citedByCount": 20,
+      "citedByCount": 21,
       "countsByYear": [
         {
           "year": 2026,
@@ -16592,7 +16528,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2019,
@@ -18743,7 +18679,7 @@
           "score": 0.07280000299215317
         }
       ],
-      "citedByCount": 57,
+      "citedByCount": 58,
       "countsByYear": [
         {
           "year": 2026,
@@ -18759,7 +18695,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2022,
@@ -20196,7 +20132,7 @@
           "score": 0.010300000198185444
         }
       ],
-      "citedByCount": 35,
+      "citedByCount": 36,
       "countsByYear": [
         {
           "year": 2026,
@@ -20212,7 +20148,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2022,
@@ -20409,7 +20345,7 @@
           "name": "Hidde L. Ploegh",
           "orcid": "https://orcid.org/0000-0002-1090-6071",
           "position": "last",
-          "corresponding": false,
+          "corresponding": true,
           "institutions": [
             "Whitehead Institute for Biomedical Research",
             "Massachusetts Institute of Technology"
@@ -20850,7 +20786,7 @@
           ]
         },
         {
-          "name": "Marc Bierings",
+          "name": "Marc B. Bierings",
           "orcid": "https://orcid.org/0000-0002-0192-3080",
           "position": "middle",
           "corresponding": false,
@@ -23588,7 +23524,7 @@
           ]
         },
         {
-          "name": "Marc Bierings",
+          "name": "Marc B. Bierings",
           "orcid": "https://orcid.org/0000-0002-0192-3080",
           "position": "middle",
           "corresponding": false,
@@ -24051,7 +23987,7 @@
           ]
         },
         {
-          "name": "Marc Bierings",
+          "name": "Marc B. Bierings",
           "orcid": "https://orcid.org/0000-0002-0192-3080",
           "position": "middle",
           "corresponding": false,
@@ -24376,7 +24312,7 @@
           ]
         },
         {
-          "name": "Marc Bierings",
+          "name": "Marc B. Bierings",
           "orcid": "https://orcid.org/0000-0002-0192-3080",
           "position": "middle",
           "corresponding": false,
@@ -25234,7 +25170,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 11,
+      "citedByCount": 12,
       "countsByYear": [
         {
           "year": 2026,
@@ -25254,6 +25190,10 @@
         },
         {
           "year": 2022,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2021,
           "cited_by_count": 1
         },
         {
@@ -25298,7 +25238,7 @@
       "pmcid": null,
       "url": "http://europepmc.org/abstract/med/25258025",
       "fullTextUrl": null,
-      "bestOpenAccessUrl": "https://doi.org/10.1016/j.trim.2014.09.008",
+      "bestOpenAccessUrl": "https://hdl.handle.net/11370/05ecd78a-5813-4c31-b17c-7c11ce199bc3",
       "openAlexId": "https://openalex.org/W2076248193",
       "openAlexType": "article",
       "crossrefType": "journal-article",
@@ -25753,7 +25693,7 @@
         }
       ],
       "isOpenAccess": true,
-      "openAccessStatus": "bronze",
+      "openAccessStatus": "green",
       "relatedOpenAlexWorks": [
         "https://openalex.org/W4248224126",
         "https://openalex.org/W2000011150",
@@ -25854,15 +25794,15 @@
           "score": 0.006599999964237213
         }
       ],
-      "citedByCount": 131,
+      "citedByCount": 132,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 7
+          "cited_by_count": 8
         },
         {
           "year": 2025,
-          "cited_by_count": 11
+          "cited_by_count": 10
         },
         {
           "year": 2024,
@@ -25878,7 +25818,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 12
+          "cited_by_count": 13
         },
         {
           "year": 2020,
@@ -26189,7 +26129,7 @@
           "score": 0.03020000085234642
         }
       ],
-      "citedByCount": 104,
+      "citedByCount": 105,
       "countsByYear": [
         {
           "year": 2026,
@@ -26213,7 +26153,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 12
+          "cited_by_count": 13
         },
         {
           "year": 2020,
@@ -26476,7 +26416,7 @@
           ]
         },
         {
-          "name": "Érika F. Campos",
+          "name": "Érika Fernandes Campos",
           "orcid": "https://orcid.org/0000-0002-7180-2364",
           "position": "middle",
           "corresponding": false,
@@ -26837,7 +26777,7 @@
           ]
         },
         {
-          "name": "A. Canossi",
+          "name": "Angelica Canossi",
           "orcid": "https://orcid.org/0000-0002-2790-905X",
           "position": "middle",
           "corresponding": false,
@@ -26959,7 +26899,7 @@
           ]
         },
         {
-          "name": "M. Martinetti",
+          "name": "Miryam Martinetti",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -27098,7 +27038,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 112,
+      "citedByCount": 113,
       "countsByYear": [
         {
           "year": 2026,
@@ -27114,7 +27054,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 5
+          "cited_by_count": 6
         },
         {
           "year": 2022,
@@ -27383,7 +27323,7 @@
           ]
         },
         {
-          "name": "A. Canossi",
+          "name": "Angelica Canossi",
           "orcid": "https://orcid.org/0000-0002-2790-905X",
           "position": "middle",
           "corresponding": false,
@@ -27593,7 +27533,7 @@
         },
         {
           "name": "Victorien M. Wolters",
-          "orcid": "",
+          "orcid": "https://orcid.org/0000-0001-9945-3162",
           "position": "middle",
           "corresponding": false,
           "institutions": [
@@ -28500,9 +28440,7 @@
           "orcid": "https://orcid.org/0000-0002-7271-8252",
           "position": "middle",
           "corresponding": false,
-          "institutions": [
-            "University of Minnesota Medical Center"
-          ]
+          "institutions": []
         },
         {
           "name": "Eric Spierings",
@@ -28653,7 +28591,7 @@
         }
       ],
       "isOpenAccess": true,
-      "openAccessStatus": "hybrid",
+      "openAccessStatus": "bronze",
       "relatedOpenAlexWorks": [
         "https://openalex.org/W7100596288",
         "https://openalex.org/W2139135969",
@@ -28711,7 +28649,7 @@
         },
         {
           "name": "Victorien M. Wolters",
-          "orcid": "",
+          "orcid": "https://orcid.org/0000-0001-9945-3162",
           "position": "middle",
           "corresponding": false,
           "institutions": []
@@ -28906,7 +28844,7 @@
         },
         {
           "name": "Victorien M. Wolters",
-          "orcid": "",
+          "orcid": "https://orcid.org/0000-0001-9945-3162",
           "position": "middle",
           "corresponding": false,
           "institutions": []
@@ -31159,7 +31097,7 @@
           ]
         },
         {
-          "name": "A. Canossi",
+          "name": "Angelica Canossi",
           "orcid": "https://orcid.org/0000-0002-2790-905X",
           "position": "middle",
           "corresponding": false,
@@ -31299,7 +31237,7 @@
           ]
         },
         {
-          "name": "M. Martinetti",
+          "name": "Miryam Martinetti",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -32568,7 +32506,7 @@
           "institutions": []
         },
         {
-          "name": "Marc Bierings",
+          "name": "Marc B. Bierings",
           "orcid": "https://orcid.org/0000-0002-0192-3080",
           "position": "middle",
           "corresponding": false,
@@ -33168,7 +33106,7 @@
           "score": 0.005900000222027302
         }
       ],
-      "citedByCount": 92,
+      "citedByCount": 93,
       "countsByYear": [
         {
           "year": 2025,
@@ -33192,7 +33130,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2017,
@@ -33501,7 +33439,7 @@
           ]
         },
         {
-          "name": "Jennifer Caldwell",
+          "name": "Jennifer A. Caldwell",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -34573,7 +34511,7 @@
           "score": 0
         }
       ],
-      "citedByCount": 82,
+      "citedByCount": 83,
       "countsByYear": [
         {
           "year": 2026,
@@ -34601,7 +34539,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2019,
