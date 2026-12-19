@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0001-9441-1019",
-  "generatedAt": "2026-12-18T10:41:40.354Z",
+  "generatedAt": "2026-12-19T10:14:25.448Z",
   "source": "ORCID scholarly publications with verified Eric Spierings authorship; conference abstracts classified separately; enriched with Crossref, Europe PMC and OpenAlex metadata; curated conference abstracts verified against publisher, congress and institutional sources",
   "includedWorkTypes": [
     "book",
@@ -40,7 +40,7 @@
       "type": "journal-article",
       "typeLabel": "Journal-Article",
       "doi": "10.1016/j.humimm.2026.112104",
-      "pmid": null,
+      "pmid": "42963286",
       "pmcid": null,
       "url": "https://doi.org/10.1016/j.humimm.2026.112104",
       "fullTextUrl": null,
@@ -114,7 +114,19 @@
       "key": false,
       "impactFactor": null,
       "impactFactorSource": null,
-      "meshTerms": [],
+      "meshTerms": [
+        "Humans",
+        "HLA Antigens",
+        "Histocompatibility Testing",
+        "Kidney Transplantation",
+        "Organ Transplantation",
+        "Histocompatibility",
+        "Genotype",
+        "Tissue Donors",
+        "Tissue and Organ Procurement",
+        "United States",
+        "Transplant Recipients"
+      ],
       "keywords": [
         "organ allocation",
         "histocompatibility",
@@ -167,10 +179,10 @@
       "type": "journal-article",
       "typeLabel": "Journal-Article",
       "doi": "10.1002/adhm.71737",
-      "pmid": null,
-      "pmcid": null,
+      "pmid": "42765550",
+      "pmcid": "PMC13691386",
       "url": "https://doi.org/10.1002/adhm.71737",
-      "fullTextUrl": null,
+      "fullTextUrl": "https://europepmc.org/articles/PMC13691386",
       "bestOpenAccessUrl": "https://doi.org/10.1002/adhm.71737",
       "openAlexId": "https://openalex.org/W7213878845",
       "openAlexType": "article",
@@ -304,7 +316,16 @@
       "key": false,
       "impactFactor": null,
       "impactFactorSource": null,
-      "meshTerms": [],
+      "meshTerms": [
+        "Heart Valves",
+        "Leukocytes, Mononuclear",
+        "Killer Cells, Natural",
+        "Humans",
+        "Lentivirus",
+        "Gene Expression Profiling",
+        "Heart Valve Prosthesis",
+        "Immune Evasion"
+      ],
       "keywords": [
         "immune evasion",
         "lentiviral gene delivery",
@@ -360,9 +381,9 @@
       "typeLabel": "Journal-Article",
       "doi": "10.1111/tan.70725",
       "pmid": "42007733",
-      "pmcid": null,
+      "pmcid": "PMC13094400",
       "url": "https://doi.org/10.1111/tan.70725",
-      "fullTextUrl": null,
+      "fullTextUrl": "https://europepmc.org/articles/PMC13094400",
       "bestOpenAccessUrl": "https://doi.org/10.1111/tan.70725",
       "openAlexId": "https://openalex.org/W7154974896",
       "openAlexType": "review",
@@ -475,7 +496,15 @@
       "key": true,
       "impactFactor": 5,
       "impactFactorSource": "Configured manually",
-      "meshTerms": [],
+      "meshTerms": [
+        "Humans",
+        "HLA Antigens",
+        "Histocompatibility Testing",
+        "Genotype",
+        "Quality Control",
+        "Genotyping Techniques",
+        "Laboratories, Clinical"
+      ],
       "keywords": [
         "HLA typing",
         "laboratory data management",
@@ -538,10 +567,10 @@
       "type": "journal-article",
       "typeLabel": "Journal-Article",
       "doi": "10.1111/tan.70693",
-      "pmid": null,
-      "pmcid": null,
+      "pmid": "42261830",
+      "pmcid": "PMC13060008",
       "url": "https://doi.org/10.1111/tan.70693",
-      "fullTextUrl": null,
+      "fullTextUrl": "https://europepmc.org/articles/PMC13060008",
       "bestOpenAccessUrl": "https://doi.org/10.1111/tan.70693",
       "openAlexId": "https://openalex.org/W7151842473",
       "openAlexType": "article",
@@ -550,7 +579,7 @@
       "abstract": "Standardised data representation is fundamental to the integrity, interoperability and reproducibility of immunogenetics and histocompatibility testing. While well-established standards such as the genotype list (GL) String, histoimmunogenetics markup language (HML) and minimum information for reporting next-generation sequence genotyping exist for encoding HLA genotyping results, no equivalent syntax currently exists for describing phenotype- or antigen-level information that underlies antibody testing and immunological risk assessment. We introduce the phenotype list (PL) String grammar and the phenotype list string code (PLSC) syntax, structured, machine-readable grammars designed to represent antigen- and protein-level data across three contexts: (1) the HLA phenotype composition of assay reagents, (2) test results derived from those reagents and (3) clinical interpretations of HLA antibody specificities. PL String extends the hierarchical logic of the GL String grammar, while adapting a subset of GL String delimiters and rules to describe ambiguity, heterodimeric relationships and phenotypic composition. PL String incorporates explicit namespace definitions (e.g., World Health Organization HLA Nomenclature Committee for Factors of the HLA System, Organ Procurement and Transplantation Network, Eurotransplant and NMDP) to ensure traceability and compatibility with existing regulatory and operational frameworks. By harmonising how HLA phenotypic and antibody data are encoded, PL Strings enable automated data exchange between laboratories, registries and information systems, reducing transcription errors and improving computational interpretation. This new grammar establishes a foundation for interoperable representation of serologic and functional HLA data, facilitating reproducible research and enhancing clinical decision support in transplantation and immunogenetics. Technical specifications for PL Strings and PLSCs are available at plstring.org.",
       "authors": [
         {
-          "name": "Steven J. Mack",
+          "name": "Steven John Mack",
           "orcid": "https://orcid.org/0000-0001-9820-9547",
           "position": "first",
           "corresponding": true,
@@ -655,7 +684,14 @@
       "key": false,
       "impactFactor": 5,
       "impactFactorSource": null,
-      "meshTerms": [],
+      "meshTerms": [
+        "Humans",
+        "HLA Antigens",
+        "Histocompatibility Testing",
+        "Immunogenetics",
+        "Genotype",
+        "Phenotype"
+      ],
       "keywords": [
         "HLA phenotyping",
         "HLA antibodies",
@@ -709,10 +745,10 @@
       "type": "journal-article",
       "typeLabel": "Journal-Article",
       "doi": "10.3389/ti.2026.15423",
-      "pmid": null,
-      "pmcid": null,
+      "pmid": "41858495",
+      "pmcid": "PMC12995821",
       "url": "https://doi.org/10.3389/ti.2026.15423",
-      "fullTextUrl": null,
+      "fullTextUrl": "https://europepmc.org/articles/PMC12995821",
       "bestOpenAccessUrl": "https://doi.org/10.3389/ti.2026.15423",
       "openAlexId": "https://openalex.org/W7133521944",
       "openAlexType": "article",
@@ -939,13 +975,28 @@
       ],
       "volumeIssuePages": "vol. 39, pp. 15423",
       "categories": [
+        "matching",
         "outcome"
       ],
-      "primaryCategoryLabel": "Outcome",
+      "primaryCategoryLabel": "Epitope matching",
       "key": false,
       "impactFactor": null,
       "impactFactorSource": null,
-      "meshTerms": [],
+      "meshTerms": [
+        "Humans",
+        "Blood Group Incompatibility",
+        "ABO Blood-Group System",
+        "HLA Antigens",
+        "Histocompatibility Testing",
+        "Kidney Transplantation",
+        "Monte Carlo Method",
+        "Retrospective Studies",
+        "Algorithms",
+        "Living Donors",
+        "Tissue and Organ Procurement",
+        "Netherlands",
+        "Female"
+      ],
       "keywords": [
         "organ allocation algorithms",
         "highly sensitized patients",
@@ -1004,9 +1055,9 @@
       "typeLabel": "Journal-Article",
       "doi": "10.3389/fimmu.2026.1713932",
       "pmid": "41737233",
-      "pmcid": null,
+      "pmcid": "PMC12926155",
       "url": "https://europepmc.org/articles/PMC12926155",
-      "fullTextUrl": null,
+      "fullTextUrl": "https://europepmc.org/articles/PMC12926155",
       "bestOpenAccessUrl": "https://doi.org/10.3389/fimmu.2026.1713932",
       "openAlexId": "https://openalex.org/W7128363087",
       "openAlexType": "article",
@@ -1115,7 +1166,20 @@
       "key": false,
       "impactFactor": 7,
       "impactFactorSource": null,
-      "meshTerms": [],
+      "meshTerms": [
+        "T-Lymphocytes",
+        "Humans",
+        "Cytomegalovirus",
+        "Cytomegalovirus Infections",
+        "HLA-B Antigens",
+        "Kidney Transplantation",
+        "Retrospective Studies",
+        "Graft Rejection",
+        "Adult",
+        "Middle Aged",
+        "Female",
+        "Male"
+      ],
       "keywords": [
         "CMV serostatus",
         "T cell-mediated rejection",
@@ -5365,7 +5429,7 @@
           ]
         },
         {
-          "name": "Nila H. Servaas",
+          "name": "Nila Hendrika Servaas",
           "orcid": "https://orcid.org/0000-0002-9825-7554",
           "position": "middle",
           "corresponding": false,
@@ -7123,11 +7187,11 @@
           "score": 0.0005000000237487257
         }
       ],
-      "citedByCount": 63,
+      "citedByCount": 64,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 13
+          "cited_by_count": 14
         },
         {
           "year": 2025,
@@ -10583,7 +10647,7 @@
           "score": 0.11349999904632568
         }
       ],
-      "citedByCount": 60,
+      "citedByCount": 61,
       "countsByYear": [
         {
           "year": 2026,
@@ -10607,7 +10671,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 8
+          "cited_by_count": 9
         },
         {
           "year": 2020,
@@ -12372,7 +12436,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 60,
+      "citedByCount": 61,
       "countsByYear": [
         {
           "year": 2026,
@@ -12392,7 +12456,7 @@
         },
         {
           "year": 2022,
-          "cited_by_count": 17
+          "cited_by_count": 18
         },
         {
           "year": 2021,
@@ -17321,11 +17385,11 @@
           "score": 0.0010999999940395355
         }
       ],
-      "citedByCount": 132,
+      "citedByCount": 134,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 10
+          "cited_by_count": 11
         },
         {
           "year": 2025,
@@ -17333,7 +17397,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 19
+          "cited_by_count": 20
         },
         {
           "year": 2023,
@@ -18543,7 +18607,7 @@
           "score": 0.0003000000142492354
         }
       ],
-      "citedByCount": 19,
+      "citedByCount": 20,
       "countsByYear": [
         {
           "year": 2025,
@@ -18555,7 +18619,7 @@
         },
         {
           "year": 2023,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2022,
@@ -19649,7 +19713,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 206,
+      "citedByCount": 208,
       "countsByYear": [
         {
           "year": 2026,
@@ -19673,11 +19737,11 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 22
+          "cited_by_count": 23
         },
         {
           "year": 2020,
-          "cited_by_count": 18
+          "cited_by_count": 19
         },
         {
           "year": 2019,
@@ -25794,7 +25858,7 @@
           "score": 0.006599999964237213
         }
       ],
-      "citedByCount": 132,
+      "citedByCount": 134,
       "countsByYear": [
         {
           "year": 2026,
@@ -25802,7 +25866,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 10
+          "cited_by_count": 11
         },
         {
           "year": 2024,
@@ -25826,7 +25890,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 12
+          "cited_by_count": 13
         },
         {
           "year": 2018,
@@ -27038,7 +27102,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 113,
+      "citedByCount": 115,
       "countsByYear": [
         {
           "year": 2026,
@@ -27046,7 +27110,7 @@
         },
         {
           "year": 2025,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2024,
@@ -27066,7 +27130,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 10
+          "cited_by_count": 11
         },
         {
           "year": 2019,
@@ -27954,7 +28018,7 @@
           "score": 0.00039999998989515007
         }
       ],
-      "citedByCount": 126,
+      "citedByCount": 127,
       "countsByYear": [
         {
           "year": 2026,
@@ -27978,7 +28042,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 12
+          "cited_by_count": 13
         },
         {
           "year": 2020,
@@ -28235,7 +28299,7 @@
           "score": 0.04349999874830246
         }
       ],
-      "citedByCount": 36,
+      "citedByCount": 37,
       "countsByYear": [
         {
           "year": 2024,
@@ -28259,7 +28323,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2018,
@@ -30578,7 +30642,7 @@
         },
         {
           "name": "Anne Chouquet",
-          "orcid": "",
+          "orcid": "https://orcid.org/0009-0001-5540-2360",
           "position": "middle",
           "corresponding": false,
           "institutions": [
@@ -31018,8 +31082,12 @@
           "score": 0.19760000705718994
         }
       ],
-      "citedByCount": 8,
+      "citedByCount": 10,
       "countsByYear": [
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
         {
           "year": 2018,
           "cited_by_count": 1
@@ -31434,7 +31502,7 @@
           "score": 0.06449999660253525
         }
       ],
-      "citedByCount": 89,
+      "citedByCount": 90,
       "countsByYear": [
         {
           "year": 2026,
@@ -31450,7 +31518,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2018,
@@ -31599,7 +31667,7 @@
           "score": 0.00019999999494757503
         }
       ],
-      "citedByCount": 69,
+      "citedByCount": 70,
       "countsByYear": [
         {
           "year": 2025,
@@ -32364,7 +32432,7 @@
           "score": 0.00139999995008111
         }
       ],
-      "citedByCount": 69,
+      "citedByCount": 70,
       "countsByYear": [
         {
           "year": 2026,
@@ -33106,7 +33174,7 @@
           "score": 0.005900000222027302
         }
       ],
-      "citedByCount": 93,
+      "citedByCount": 95,
       "countsByYear": [
         {
           "year": 2025,
@@ -33130,7 +33198,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 4
+          "cited_by_count": 5
         },
         {
           "year": 2017,
@@ -33317,7 +33385,7 @@
           "score": 0.07509999722242355
         }
       ],
-      "citedByCount": 139,
+      "citedByCount": 140,
       "countsByYear": [
         {
           "year": 2026,
@@ -33329,7 +33397,7 @@
         },
         {
           "year": 2024,
-          "cited_by_count": 1
+          "cited_by_count": 2
         },
         {
           "year": 2022,
@@ -33658,7 +33726,7 @@
           "score": 0.2062000036239624
         }
       ],
-      "citedByCount": 122,
+      "citedByCount": 123,
       "countsByYear": [
         {
           "year": 2026,
@@ -33682,7 +33750,7 @@
         },
         {
           "year": 2019,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2018,
@@ -34511,7 +34579,7 @@
           "score": 0
         }
       ],
-      "citedByCount": 83,
+      "citedByCount": 84,
       "countsByYear": [
         {
           "year": 2026,
@@ -34555,7 +34623,7 @@
         },
         {
           "year": 2016,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2015,
