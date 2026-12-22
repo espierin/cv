@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0001-9441-1019",
-  "generatedAt": "2026-12-20T10:12:36.608Z",
+  "generatedAt": "2026-12-22T11:42:38.125Z",
   "source": "ORCID scholarly publications with verified Eric Spierings authorship; conference abstracts classified separately; enriched with Crossref, Europe PMC and OpenAlex metadata; curated conference abstracts verified against publisher, congress and institutional sources",
   "includedWorkTypes": [
     "book",
@@ -1675,11 +1675,11 @@
           "score": 0.000699999975040555
         }
       ],
-      "citedByCount": 2,
+      "citedByCount": 3,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 2
+          "cited_by_count": 3
         }
       ],
       "isOpenAccess": true,
@@ -11777,7 +11777,7 @@
         },
         {
           "name": "Keith M. O. Wilson",
-          "orcid": "https://orcid.org/0000-0002-1288-1293",
+          "orcid": "https://orcid.org/0000-0002-6327-9366",
           "position": "middle",
           "corresponding": false,
           "institutions": []
@@ -13496,8 +13496,8 @@
           ]
         },
         {
-          "name": "Henderikus G. Otten",
-          "orcid": "",
+          "name": "Henny G. Otten",
+          "orcid": "https://orcid.org/0000-0002-6927-2683",
           "position": "middle",
           "corresponding": false,
           "institutions": [
@@ -14561,8 +14561,8 @@
           ]
         },
         {
-          "name": "Henderikus G. Otten",
-          "orcid": "",
+          "name": "Henny G. Otten",
+          "orcid": "https://orcid.org/0000-0002-6927-2683",
           "position": "middle",
           "corresponding": false,
           "institutions": [
@@ -22042,8 +22042,8 @@
           ]
         },
         {
-          "name": "Pascale Loiseau",
-          "orcid": "",
+          "name": "Pascal Loiseau",
+          "orcid": "https://orcid.org/0000-0003-4835-0408",
           "position": "middle",
           "corresponding": false,
           "institutions": [
@@ -25858,7 +25858,7 @@
           "score": 0.006599999964237213
         }
       ],
-      "citedByCount": 134,
+      "citedByCount": 135,
       "countsByYear": [
         {
           "year": 2026,
@@ -25886,7 +25886,7 @@
         },
         {
           "year": 2020,
-          "cited_by_count": 10
+          "cited_by_count": 11
         },
         {
           "year": 2019,
@@ -30476,11 +30476,11 @@
           "score": 0
         }
       ],
-      "citedByCount": 79,
+      "citedByCount": 80,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2025,
@@ -30761,11 +30761,7 @@
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 2
-        },
-        {
-          "year": 2025,
-          "cited_by_count": 1
+          "cited_by_count": 3
         },
         {
           "year": 2024,
