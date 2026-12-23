@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0001-9441-1019",
-  "generatedAt": "2026-12-22T11:42:38.125Z",
+  "generatedAt": "2026-12-23T11:34:24.754Z",
   "source": "ORCID scholarly publications with verified Eric Spierings authorship; conference abstracts classified separately; enriched with Crossref, Europe PMC and OpenAlex metadata; curated conference abstracts verified against publisher, congress and institutional sources",
   "includedWorkTypes": [
     "book",
@@ -3258,7 +3258,7 @@
           ]
         },
         {
-          "name": "S. Bandstra",
+          "name": "Selle Bandstra",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
@@ -7371,7 +7371,7 @@
           ]
         },
         {
-          "name": "Martin Elferink",
+          "name": "Martin G. Elferink",
           "orcid": "https://orcid.org/0000-0002-7940-7422",
           "position": "middle",
           "corresponding": false,
@@ -8097,8 +8097,8 @@
           ]
         },
         {
-          "name": "Christien E.M. Voorter",
-          "orcid": "",
+          "name": "Christina E.M. Voorter",
+          "orcid": "https://orcid.org/0000-0001-5839-7889",
           "position": "middle",
           "corresponding": false,
           "institutions": [
@@ -13312,8 +13312,8 @@
           ]
         },
         {
-          "name": "Christien E.M. Voorter",
-          "orcid": "",
+          "name": "Christina E.M. Voorter",
+          "orcid": "https://orcid.org/0000-0001-5839-7889",
           "position": "middle",
           "corresponding": false,
           "institutions": [
@@ -14087,11 +14087,11 @@
           "score": 0.11659999936819077
         }
       ],
-      "citedByCount": 27,
+      "citedByCount": 28,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2025,
@@ -14379,8 +14379,8 @@
           ]
         },
         {
-          "name": "Christien E.M. Voorter",
-          "orcid": "",
+          "name": "Christina E.M. Voorter",
+          "orcid": "https://orcid.org/0000-0001-5839-7889",
           "position": "middle",
           "corresponding": false,
           "institutions": [
@@ -19033,8 +19033,8 @@
           ]
         },
         {
-          "name": "Christien E.M. Voorter",
-          "orcid": "",
+          "name": "Christina E.M. Voorter",
+          "orcid": "https://orcid.org/0000-0001-5839-7889",
           "position": "middle",
           "corresponding": false,
           "institutions": [
@@ -20933,8 +20933,8 @@
           ]
         },
         {
-          "name": "Christien E.M. Voorter",
-          "orcid": "",
+          "name": "Christina E.M. Voorter",
+          "orcid": "https://orcid.org/0000-0001-5839-7889",
           "position": "middle",
           "corresponding": false,
           "institutions": [
@@ -27102,7 +27102,7 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 115,
+      "citedByCount": 116,
       "countsByYear": [
         {
           "year": 2026,
@@ -27126,7 +27126,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 8
+          "cited_by_count": 9
         },
         {
           "year": 2020,
@@ -32346,7 +32346,7 @@
           ]
         },
         {
-          "name": "R. Sundmacher",
+          "name": "Rainer Sundmacher",
           "orcid": "",
           "position": "middle",
           "corresponding": false,
