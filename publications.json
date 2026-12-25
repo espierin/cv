@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0001-9441-1019",
-  "generatedAt": "2026-12-24T11:34:35.263Z",
+  "generatedAt": "2026-12-25T11:37:13.656Z",
   "source": "ORCID scholarly publications with verified Eric Spierings authorship; conference abstracts classified separately; enriched with Crossref, Europe PMC and OpenAlex metadata; curated conference abstracts verified against publisher, congress and institutional sources",
   "includedWorkTypes": [
     "book",
@@ -6284,11 +6284,11 @@
           "score": 0.006399999838322401
         }
       ],
-      "citedByCount": 14,
+      "citedByCount": 15,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 3
+          "cited_by_count": 4
         },
         {
           "year": 2025,
@@ -6422,11 +6422,11 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 31,
+      "citedByCount": 32,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 14
+          "cited_by_count": 15
         },
         {
           "year": 2025,
@@ -10786,11 +10786,11 @@
           "score": 0.031700000166893005
         }
       ],
-      "citedByCount": 115,
+      "citedByCount": 116,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 15
+          "cited_by_count": 16
         },
         {
           "year": 2025,
@@ -19713,11 +19713,11 @@
           "score": 0.00009999999747378752
         }
       ],
-      "citedByCount": 208,
+      "citedByCount": 209,
       "countsByYear": [
         {
           "year": 2026,
-          "cited_by_count": 25
+          "cited_by_count": 26
         },
         {
           "year": 2025,
@@ -27685,7 +27685,7 @@
           "score": 0
         }
       ],
-      "citedByCount": 51,
+      "citedByCount": 52,
       "countsByYear": [
         {
           "year": 2025,
@@ -27705,7 +27705,7 @@
         },
         {
           "year": 2021,
-          "cited_by_count": 2
+          "cited_by_count": 3
         },
         {
           "year": 2020,
