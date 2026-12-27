@@ -1,6 +1,6 @@
 {
   "orcid": "0000-0001-9441-1019",
-  "generatedAt": "2026-12-26T11:02:21.407Z",
+  "generatedAt": "2026-12-27T11:13:33.558Z",
   "source": "ORCID scholarly publications with verified Eric Spierings authorship; conference abstracts classified separately; enriched with Crossref, Europe PMC and OpenAlex metadata; curated conference abstracts verified against publisher, congress and institutional sources",
   "includedWorkTypes": [
     "book",
@@ -11459,8 +11459,8 @@
           ]
         },
         {
-          "name": "Yoshihisa Kodera",
-          "orcid": "",
+          "name": "Y Kodera",
+          "orcid": "https://orcid.org/0000-0003-0538-0105",
           "position": "middle",
           "corresponding": false,
           "institutions": []
@@ -19609,8 +19609,8 @@
           ]
         },
         {
-          "name": "F. Halleck",
-          "orcid": "",
+          "name": "Fabian Halleck",
+          "orcid": "https://orcid.org/0000-0001-9449-2058",
           "position": "middle",
           "corresponding": false,
           "institutions": [
